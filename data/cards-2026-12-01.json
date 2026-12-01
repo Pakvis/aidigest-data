@@ -57,25 +57,25 @@
       ]
     },
     {
-      "confidence" : "high",
-      "created_at" : "2026-11-30T12:00:18Z",
-      "id" : "2026-12-01-34404f6fe4ff",
+      "confidence" : "medium",
+      "created_at" : "2026-12-01T11:48:41Z",
+      "id" : "2026-12-01-bd49ecc0cbab",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "Mistral AI",
-          "title" : "Introducing Mistral Multimodal Embed",
-          "url" : "https:\/\/mistral.ai\/news\/mistral-multimodal-embed\/"
+          "source_name" : "The Verge AI",
+          "title" : "Valve cancels indie game showcase amid a deluge of AI slop",
+          "url" : "https:\/\/www.theverge.com\/games\/1047879\/steam-next-fest-february-2027-canceled-ai-slop"
         }
       ],
-      "summary" : "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "summary" : "Steam's weeklong Next Fest events are a popular showcase for indie developers which provide hundreds of playable demos for upcoming game releases.",
       "summary_method" : "source-extract",
-      "title" : "Introducing Mistral Multimodal Embed",
+      "title" : "Valve cancels indie game showcase amid a deluge of AI slop",
       "topics" : [
-        "Image Models"
+        "AI"
       ]
     },
     {
@@ -211,6 +211,28 @@
       ]
     },
     {
+      "confidence" : "high",
+      "created_at" : "2026-11-30T12:00:18Z",
+      "id" : "2026-12-01-34404f6fe4ff",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Mistral AI",
+          "title" : "Introducing Mistral Multimodal Embed",
+          "url" : "https:\/\/mistral.ai\/news\/mistral-multimodal-embed\/"
+        }
+      ],
+      "summary" : "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "summary_method" : "source-extract",
+      "title" : "Introducing Mistral Multimodal Embed",
+      "topics" : [
+        "Image Models"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-11-28T14:00:00Z",
       "id" : "2026-12-01-ad4d0a47c36f",
@@ -254,41 +276,19 @@
         "Agents",
         "Gemini"
       ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-11-30T15:00:00Z",
-      "id" : "2026-12-01-900fc4c26f32",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "Google AI Blog",
-          "title" : "We're rolling out a new model training control for Search Services History.",
-          "url" : "https:\/\/blog.google\/products-and-platforms\/products\/search\/search-services-history-controls\/"
-        }
-      ],
-      "summary" : "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history.",
-      "summary_method" : "source-extract",
-      "title" : "We're rolling out a new model training control for Search Services History.",
-      "topics" : [
-        "AI"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 6,
-    "summary" : "• The College Board says SAT test taker data was breached with help from AI\n• Amazon launches AI office apps to challenge Microsoft and Google\n• Introducing Mistral Multimodal Embed",
+    "summary" : "• The College Board says SAT test taker data was breached with help from AI\n• Amazon launches AI office apps to challenge Microsoft and Google\n• Valve cancels indie game showcase amid a deluge of AI slop",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-01",
-  "generated_at" : "2026-12-01T11:03:32Z",
+  "generated_at" : "2026-12-01T13:00:35Z",
   "processing_report" : {
-    "generated_at" : "2026-12-01T11:03:36Z",
+    "generated_at" : "2026-12-01T13:00:39Z",
     "high_card_count" : 1,
     "source_reports" : [
       {
@@ -296,14 +296,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-11-30T14:32:22Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-01T11:03:36Z",
+        "processed_at" : "2026-12-01T13:00:39Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-01T11:03:35Z",
+        "processed_at" : "2026-12-01T13:00:38Z",
         "state" : "processed"
       },
       {
@@ -311,7 +311,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -319,7 +319,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-11-30T22:19:21Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -327,7 +327,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-11-30T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -335,7 +335,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-11-24T13:07:53Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -343,7 +343,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-11-30T22:15:02Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -351,7 +351,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-11-30T22:02:40Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -359,7 +359,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -367,7 +367,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-11-30T12:00:18Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -375,7 +375,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -383,7 +383,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-11-30T08:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -391,7 +391,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-11-28T14:00:00Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-01T11:03:35Z",
+        "processed_at" : "2026-12-01T13:00:37Z",
         "state" : "processed"
       },
       {
@@ -399,7 +399,7 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-11-30T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -407,15 +407,15 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-01T08:30:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-01T11:03:32Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
         "article_count" : 11,
         "id" : "the-ai-report",
-        "latest_article_at" : "2026-10-26T11:01:00Z",
+        "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-01T11:03:35Z",
+        "processed_at" : "2026-12-01T13:00:38Z",
         "state" : "processed"
       },
       {
@@ -423,22 +423,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-11-30T17:05:09Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-01T11:03:34Z",
+        "processed_at" : "2026-12-01T13:00:38Z",
         "state" : "processed"
       },
       {
-        "article_count" : 7,
+        "article_count" : 8,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-11-30T23:06:28Z",
+        "latest_article_at" : "2026-12-01T11:48:41Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-01T11:03:32Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "processed"
       },
       {
@@ -446,7 +446,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-01T11:03:33Z",
+        "processed_at" : "2026-12-01T13:00:36Z",
         "state" : "empty"
       }
     ],
