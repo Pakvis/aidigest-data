@@ -23,6 +23,28 @@
       ]
     },
     {
+      "confidence" : "high",
+      "created_at" : "2026-12-01T16:30:00Z",
+      "id" : "2026-12-01-d79697473804",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "OpenAI and AWS expand partnership at re:Invent",
+          "url" : "https:\/\/openai.com\/index\/openai-aws-reinvent-2026"
+        }
+      ],
+      "summary" : "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI and AWS expand partnership at re:Invent",
+      "topics" : [
+        "Enterprise"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-12-01T14:55:32Z",
       "id" : "2026-12-01-07be25da0af7",
@@ -68,44 +90,22 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-11-30T15:10:04Z",
-      "id" : "2026-12-01-4953152a8af5",
+      "created_at" : "2026-12-01T15:10:22Z",
+      "id" : "2026-12-01-0db54040e54b",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "The Verge AI",
-          "title" : "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1046511\/anthropic-ceo-dario-amodei-ai-slowdown"
+          "source_name" : "TechCrunch AI",
+          "title" : "Huang defends China chip strategy, denies national security violations",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/01\/huang-defends-china-chip-strategy-denies-national-security-violations\/"
         }
       ],
-      "summary" : "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace .",
+      "summary" : "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
       "summary_method" : "source-extract",
-      "title" : "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "topics" : [
-        "Anthropic"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-11-30T15:03:11Z",
-      "id" : "2026-12-01-a0e3fb543fbd",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Now Jensen Huang says Nvidia will get tough on AI export controls",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1046451\/nvidia-ai-export-controls-compliance"
-        }
-      ],
-      "summary" : "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence\/National Security (GINS).",
-      "summary_method" : "source-extract",
-      "title" : "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "title" : "Huang defends China chip strategy, denies national security violations",
       "topics" : [
         "Compute"
       ]
@@ -255,25 +255,25 @@
       ]
     },
     {
-      "confidence" : "high",
-      "created_at" : "2026-12-01T12:00:23Z",
-      "id" : "2026-12-01-9cabe6393ced",
-      "importance" : "low",
+      "confidence" : "medium",
+      "created_at" : "2026-11-30T15:10:04Z",
+      "id" : "2026-12-01-4953152a8af5",
+      "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "Mistral AI",
-          "title" : "Voxtral Transcribe 3: Under the hood.",
-          "url" : "https:\/\/mistral.ai\/news\/voxtral-transcribe-3-tech-deep-dive\/"
+          "source_name" : "The Verge AI",
+          "title" : "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1046511\/anthropic-ceo-dario-amodei-ai-slowdown"
         }
       ],
-      "summary" : "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "summary" : "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace .",
       "summary_method" : "source-extract",
-      "title" : "Voxtral Transcribe 3: Under the hood.",
+      "title" : "Anthropic’s CEO is still calling for someone to put the brakes on AI",
       "topics" : [
-        "AI"
+        "Anthropic"
       ]
     }
   ],
@@ -281,13 +281,13 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 5,
-    "summary" : "• The College Board says SAT test taker data was breached with help from AI\n• Nvidia reveals AI servers designed for SpaceX satellites that will launch next year\n• Valve cancels indie game showcase amid a deluge of AI slop",
+    "summary" : "• The College Board says SAT test taker data was breached with help from AI\n• OpenAI and AWS expand partnership at re:Invent\n• Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-01",
-  "generated_at" : "2026-12-01T15:02:35Z",
+  "generated_at" : "2026-12-01T17:04:42Z",
   "processing_report" : {
-    "generated_at" : "2026-12-01T15:02:39Z",
+    "generated_at" : "2026-12-01T17:04:46Z",
     "high_card_count" : 1,
     "source_reports" : [
       {
@@ -295,14 +295,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-11-30T14:32:22Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-01T15:02:39Z",
+        "processed_at" : "2026-12-01T17:04:46Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-01T15:02:38Z",
+        "processed_at" : "2026-12-01T17:04:45Z",
         "state" : "processed"
       },
       {
@@ -310,7 +310,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-01T15:02:37Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -318,7 +318,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-11-30T22:19:21Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -326,23 +326,23 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-11-30T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "deepmind-blog",
-        "latest_article_at" : "2026-11-24T13:07:53Z",
+        "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-11-30T22:15:02Z",
+        "latest_article_at" : "2026-12-01T15:56:55Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -350,7 +350,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-11-30T22:02:40Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-01T15:02:37Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -358,7 +358,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
@@ -366,7 +366,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-01T12:00:23Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -374,15 +374,15 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "openai-news",
-        "latest_article_at" : "2026-11-30T08:00:00Z",
+        "latest_article_at" : "2026-12-01T16:30:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "processed"
       },
       {
@@ -390,7 +390,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-11-28T14:00:00Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-01T15:02:38Z",
+        "processed_at" : "2026-12-01T17:04:44Z",
         "state" : "processed"
       },
       {
@@ -398,15 +398,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-01T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
-        "article_count" : 17,
+        "article_count" : 16,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-01T14:00:00Z",
+        "latest_article_at" : "2026-12-01T15:10:22Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
@@ -414,7 +414,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-01T15:02:38Z",
+        "processed_at" : "2026-12-01T17:04:45Z",
         "state" : "processed"
       },
       {
@@ -422,14 +422,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-11-30T17:05:09Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-01T15:02:38Z",
+        "processed_at" : "2026-12-01T17:04:45Z",
         "state" : "processed"
       },
       {
@@ -437,7 +437,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-01T14:55:32Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:42Z",
         "state" : "processed"
       },
       {
@@ -445,7 +445,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-01T15:02:36Z",
+        "processed_at" : "2026-12-01T17:04:43Z",
         "state" : "empty"
       }
     ],
