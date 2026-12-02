@@ -48,6 +48,29 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-02T14:30:00Z",
+      "id" : "2026-12-02-d86c72ab4eef",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI just dropped the cost of Dots by $80 a month",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1048500\/openai-chatgpt-dots-plus-mobile-redesign"
+        }
+      ],
+      "summary" : "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI just dropped the cost of Dots by $80 a month",
+      "topics" : [
+        "Agents",
+        "ChatGPT"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-02T12:27:57Z",
       "id" : "2026-12-02-9dc8375d1cdc",
       "importance" : "medium",
@@ -93,28 +116,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-01T14:55:32Z",
-      "id" : "2026-12-02-bc0e3c08949d",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-          "url" : "https:\/\/www.theverge.com\/tech\/1047999\/spacex-nvidia-gpus-ai-data-centers-space"
-        }
-      ],
-      "summary" : "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
-      "summary_method" : "source-extract",
-      "title" : "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-01T19:17:08Z",
       "id" : "2026-12-02-15f92f57c0f2",
       "importance" : "medium",
@@ -134,6 +135,30 @@
       "topics" : [
         "Anthropic",
         "Research"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-02T14:35:00Z",
+      "id" : "2026-12-02-9fe2b1ae866b",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/02\/openai-rolls-out-dots-agent-to-chatgpt-plus\/"
+        }
+      ],
+      "summary" : "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "topics" : [
+        "Agents",
+        "ChatGPT",
+        "Design"
       ]
     },
     {
@@ -247,41 +272,19 @@
       "topics" : [
         "Compute"
       ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-02T00:02:51Z",
-      "id" : "2026-12-02-5a047ed1f63b",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "Latent Space",
-          "title" : "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-          "url" : "https:\/\/latent.space\/p\/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky\/"
-        }
-      ],
-      "summary" : "Model Launches and Independent Evals Amazon Ergo : Amazon released its first open-weights model, a 1.1T-parameter MoE with 55B active parameters and 1M context, aimed at software engineering and agents ( @JeffBezos , weights ).",
-      "summary_method" : "source-extract",
-      "title" : "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "topics" : [
-        "Agents"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 5,
-    "summary" : "• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\n• OpenAI and AWS expand partnership at re:Invent\n• Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "source_count" : 4,
+    "summary" : "• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\n• OpenAI and AWS expand partnership at re:Invent\n• OpenAI just dropped the cost of Dots by $80 a month",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-02",
-  "generated_at" : "2026-12-02T13:01:07Z",
+  "generated_at" : "2026-12-02T15:03:28Z",
   "processing_report" : {
-    "generated_at" : "2026-12-02T13:01:10Z",
+    "generated_at" : "2026-12-02T15:03:32Z",
     "high_card_count" : 1,
     "source_reports" : [
       {
@@ -289,14 +292,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-11-30T14:32:22Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-02T13:01:10Z",
+        "processed_at" : "2026-12-02T15:03:32Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-02T13:01:09Z",
+        "processed_at" : "2026-12-02T15:03:30Z",
         "state" : "processed"
       },
       {
@@ -304,7 +307,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -312,7 +315,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-01T19:17:08Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -320,7 +323,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-11-30T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:28Z",
         "state" : "processed"
       },
       {
@@ -328,7 +331,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -336,7 +339,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-01T15:56:55Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -344,7 +347,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-02T00:02:51Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -352,15 +355,15 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "mistral-news",
-        "latest_article_at" : "2026-12-01T12:00:23Z",
+        "latest_article_at" : "2026-12-02T10:46:44Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -368,15 +371,15 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "openai-news",
-        "latest_article_at" : "2026-12-01T16:30:00Z",
+        "latest_article_at" : "2026-12-02T00:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
@@ -384,23 +387,23 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-02T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-02T13:01:09Z",
+        "processed_at" : "2026-12-02T15:03:30Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "tldr-ai",
-        "latest_article_at" : "2026-12-01T00:00:00Z",
+        "latest_article_at" : "2026-12-02T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:28Z",
         "state" : "processed"
       },
       {
         "article_count" : 16,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-02T13:00:00Z",
+        "latest_article_at" : "2026-12-02T14:35:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:28Z",
         "state" : "processed"
       },
       {
@@ -408,7 +411,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-02T13:01:10Z",
+        "processed_at" : "2026-12-02T15:03:31Z",
         "state" : "processed"
       },
       {
@@ -416,22 +419,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-11-30T17:05:09Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-02T13:01:09Z",
+        "processed_at" : "2026-12-02T15:03:30Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-02T12:27:57Z",
+        "latest_article_at" : "2026-12-02T14:30:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-02T13:01:07Z",
+        "processed_at" : "2026-12-02T15:03:28Z",
         "state" : "processed"
       },
       {
@@ -439,7 +442,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-02T13:01:08Z",
+        "processed_at" : "2026-12-02T15:03:29Z",
         "state" : "empty"
       }
     ],
