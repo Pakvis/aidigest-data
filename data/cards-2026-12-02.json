@@ -25,28 +25,6 @@
       ]
     },
     {
-      "confidence" : "medium",
-      "created_at" : "2026-11-30T20:32:52Z",
-      "id" : "2026-12-02-b95d74b76c89",
-      "importance" : "high",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "The College Board says SAT test taker data was breached with help from AI",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1047164\/sat-ai-data-breach"
-        }
-      ],
-      "summary" : "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR . In a blog post , the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to create accounts and apply for financial aid.",
-      "summary_method" : "source-extract",
-      "title" : "The College Board says SAT test taker data was breached with help from AI",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
       "confidence" : "high",
       "created_at" : "2026-12-01T16:30:00Z",
       "id" : "2026-12-02-615d3ead6acf",
@@ -66,6 +44,28 @@
       "title" : "OpenAI and AWS expand partnership at re:Invent",
       "topics" : [
         "Enterprise"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-02T12:27:57Z",
+      "id" : "2026-12-02-9dc8375d1cdc",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+          "url" : "https:\/\/www.theverge.com\/tech\/1048580\/google-favorites-search-news-discover-ai-summaries"
+        }
+      ],
+      "summary" : "One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search AI Overviews. Favorites builds on the Preferred Sources feature Google launched last year, which lets you choose the outlets you want to see featured the most in Search's Top Stories.",
+      "summary_method" : "source-extract",
+      "title" : "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "topics" : [
+        "AI"
       ]
     },
     {
@@ -115,28 +115,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-01T11:48:41Z",
-      "id" : "2026-12-02-b8f7817c0d48",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Valve cancels indie game showcase amid a deluge of AI slop",
-          "url" : "https:\/\/www.theverge.com\/games\/1047879\/steam-next-fest-february-2027-canceled-ai-slop"
-        }
-      ],
-      "summary" : "Steam's weeklong Next Fest events are a popular showcase for indie developers which provide hundreds of playable demos for upcoming game releases.",
-      "summary_method" : "source-extract",
-      "title" : "Valve cancels indie game showcase amid a deluge of AI slop",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-01T19:17:08Z",
       "id" : "2026-12-02-15f92f57c0f2",
       "importance" : "medium",
@@ -154,6 +132,30 @@
       "summary_method" : "source-extract",
       "title" : "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "topics" : [
+        "Anthropic",
+        "Research"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-02T13:00:00Z",
+      "id" : "2026-12-02-6ab47615ea94",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/02\/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents\/"
+        }
+      ],
+      "summary" : "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "summary_method" : "source-extract",
+      "title" : "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "topics" : [
+        "Agents",
         "Anthropic",
         "Research"
       ]
@@ -273,28 +275,28 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 5,
-    "summary" : "• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\n• The College Board says SAT test taker data was breached with help from AI\n• OpenAI and AWS expand partnership at re:Invent",
+    "summary" : "• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\n• OpenAI and AWS expand partnership at re:Invent\n• Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-02",
-  "generated_at" : "2026-12-02T11:03:48Z",
+  "generated_at" : "2026-12-02T13:01:07Z",
   "processing_report" : {
-    "generated_at" : "2026-12-02T11:03:52Z",
-    "high_card_count" : 2,
+    "generated_at" : "2026-12-02T13:01:10Z",
+    "high_card_count" : 1,
     "source_reports" : [
       {
         "article_count" : 12,
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-11-30T14:32:22Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-02T11:03:52Z",
+        "processed_at" : "2026-12-02T13:01:10Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-02T11:03:51Z",
+        "processed_at" : "2026-12-02T13:01:09Z",
         "state" : "processed"
       },
       {
@@ -302,7 +304,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-02T11:03:50Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -310,7 +312,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-01T19:17:08Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -318,7 +320,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-11-30T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
@@ -326,7 +328,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -334,7 +336,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-01T15:56:55Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -342,7 +344,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-02T00:02:51Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-02T11:03:50Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -350,7 +352,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
@@ -358,7 +360,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-01T12:00:23Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -366,7 +368,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
@@ -374,15 +376,15 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-01T16:30:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "processed"
       },
       {
-        "article_count" : 6,
+        "article_count" : 7,
         "id" : "superhuman-ai",
-        "latest_article_at" : "2026-11-28T14:00:00Z",
+        "latest_article_at" : "2026-12-02T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-02T11:03:51Z",
+        "processed_at" : "2026-12-02T13:01:09Z",
         "state" : "processed"
       },
       {
@@ -390,15 +392,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-01T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
-        "article_count" : 17,
+        "article_count" : 16,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-01T23:25:16Z",
+        "latest_article_at" : "2026-12-02T13:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
@@ -406,7 +408,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-02T11:03:51Z",
+        "processed_at" : "2026-12-02T13:01:10Z",
         "state" : "processed"
       },
       {
@@ -414,22 +416,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-11-30T17:05:09Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-02T11:03:51Z",
+        "processed_at" : "2026-12-02T13:01:09Z",
         "state" : "processed"
       },
       {
-        "article_count" : 8,
+        "article_count" : 7,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-01T22:15:33Z",
+        "latest_article_at" : "2026-12-02T12:27:57Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:07Z",
         "state" : "processed"
       },
       {
@@ -437,7 +439,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-02T11:03:49Z",
+        "processed_at" : "2026-12-02T13:01:08Z",
         "state" : "empty"
       }
     ],
