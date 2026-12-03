@@ -1,6 +1,29 @@
 {
   "cards" : [
     {
+      "confidence" : "high",
+      "date" : "2026-12-03",
+      "id" : "2026-12-03-23f412efc6c6",
+      "importance" : "high",
+      "sources" : [
+        {
+          "source_name" : "TLDR AI",
+          "title" : "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+          "url" : "https:\/\/tldr.tech\/ai\/2026-12-03"
+        },
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
+        }
+      ],
+      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
+      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "topics" : [
+        "Gemini"
+      ]
+    },
+    {
       "confidence" : "medium",
       "date" : "2026-12-03",
       "id" : "2026-12-03-d171528d6b63",
@@ -16,24 +39,6 @@
       "title" : "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
       "topics" : [
         "Anthropic"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-03",
-      "id" : "2026-12-03-23f412efc6c6",
-      "importance" : "high",
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
-        }
-      ],
-      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
-      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "topics" : [
-        "Gemini"
       ]
     },
     {
@@ -95,25 +100,6 @@
     {
       "confidence" : "medium",
       "date" : "2026-12-03",
-      "id" : "2026-12-03-9f190f2e8b8e",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "OpenAI just dropped the cost of Dots by $80 a month",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1048500\/openai-chatgpt-dots-plus-mobile-redesign"
-        }
-      ],
-      "summary" : "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
-      "title" : "OpenAI just dropped the cost of Dots by $80 a month",
-      "topics" : [
-        "Agents",
-        "ChatGPT"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-03",
       "id" : "2026-12-03-a6b4ad8ce629",
       "importance" : "medium",
       "sources" : [
@@ -127,26 +113,6 @@
       "title" : "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "topics" : [
         "Tooling"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-03",
-      "id" : "2026-12-03-07900333bc57",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "OpenAI rolls out Dots agent to ChatGPT Plus",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/02\/openai-rolls-out-dots-agent-to-chatgpt-plus\/"
-        }
-      ],
-      "summary" : "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "title" : "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "topics" : [
-        "Agents",
-        "ChatGPT",
-        "Design"
       ]
     },
     {
@@ -222,6 +188,43 @@
       "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
       "topics" : [
         "Coding"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "date" : "2026-12-03",
+      "id" : "2026-12-03-0097be087cf4",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "OpenAI and AWS expand partnership at re:Invent",
+          "url" : "https:\/\/openai.com\/index\/openai-aws-reinvent-2026"
+        }
+      ],
+      "summary" : "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "title" : "OpenAI and AWS expand partnership at re:Invent",
+      "topics" : [
+        "Enterprise"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "date" : "2026-12-03",
+      "id" : "2026-12-03-9f190f2e8b8e",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI just dropped the cost of Dots by $80 a month",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1048500\/openai-chatgpt-dots-plus-mobile-redesign"
+        }
+      ],
+      "summary" : "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
+      "title" : "OpenAI just dropped the cost of Dots by $80 a month",
+      "topics" : [
+        "Agents",
+        "ChatGPT"
       ]
     },
     {
