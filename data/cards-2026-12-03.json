@@ -206,6 +206,28 @@
       ]
     },
     {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T06:03:43Z",
+      "id" : "2026-12-03-2ac15800365c",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Latent Space",
+          "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+          "url" : "https:\/\/latent.space\/p\/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n\/"
+        }
+      ],
+      "summary" : "On LiveCodeBench v6, the best full-precision 2 -pass configuration is claimed to raise accuracy from 75.8% to 84.8% while cutting generated reasoning\/output tokens by 26.8% , so total layer-passes per answer are slightly reduced despite roughly +30% per-token compute.",
+      "summary_method" : "source-extract",
+      "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
       "confidence" : "high",
       "created_at" : "2026-12-02T01:05:00Z",
       "id" : "2026-12-03-fecf0123907e",
@@ -251,41 +273,19 @@
         "GPT",
         "Workflows"
       ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-02T00:00:00Z",
-      "id" : "2026-12-03-8b26540a0003",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/godaddy"
-        }
-      ],
-      "summary" : "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "summary_method" : "source-extract",
-      "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "topics" : [
-        "Coding"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 3,
+    "source_count" : 4,
     "summary" : "• Google says its new Gemini 4 voice model is faster — and can speak before you do\n• Instagram bans ‘unlabeled realistic AI content’ from recommendations\n• OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-03",
-  "generated_at" : "2026-12-03T05:03:20Z",
+  "generated_at" : "2026-12-03T07:01:04Z",
   "processing_report" : {
-    "generated_at" : "2026-12-03T05:03:23Z",
+    "generated_at" : "2026-12-03T07:01:08Z",
     "high_card_count" : 3,
     "source_reports" : [
       {
@@ -293,14 +293,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-03T05:03:23Z",
+        "processed_at" : "2026-12-03T07:01:08Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-03T05:03:23Z",
+        "processed_at" : "2026-12-03T07:01:07Z",
         "state" : "processed"
       },
       {
@@ -308,7 +308,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-03T05:03:22Z",
+        "processed_at" : "2026-12-03T07:01:06Z",
         "state" : "processed"
       },
       {
@@ -316,7 +316,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-01T19:17:08Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:06Z",
         "state" : "processed"
       },
       {
@@ -324,7 +324,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-11-30T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -332,7 +332,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -340,15 +340,15 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-03T05:01:31Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "latent-space",
-        "latest_article_at" : "2026-12-03T02:15:24Z",
+        "latest_article_at" : "2026-12-03T06:03:43Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-03T05:03:22Z",
+        "processed_at" : "2026-12-03T07:01:06Z",
         "state" : "processed"
       },
       {
@@ -356,7 +356,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -364,7 +364,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-02T10:46:44Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -372,7 +372,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -380,7 +380,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-02T20:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -388,7 +388,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-02T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-03T05:03:23Z",
+        "processed_at" : "2026-12-03T07:01:07Z",
         "state" : "processed"
       },
       {
@@ -396,7 +396,7 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-02T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -404,7 +404,7 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-03T02:10:36Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -412,7 +412,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-03T05:03:23Z",
+        "processed_at" : "2026-12-03T07:01:08Z",
         "state" : "processed"
       },
       {
@@ -420,14 +420,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-11-30T17:05:09Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-03T05:03:23Z",
+        "processed_at" : "2026-12-03T07:01:07Z",
         "state" : "processed"
       },
       {
@@ -435,7 +435,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-02T19:01:43Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "processed"
       },
       {
@@ -443,7 +443,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-03T05:03:21Z",
+        "processed_at" : "2026-12-03T07:01:05Z",
         "state" : "empty"
       }
     ],
