@@ -3,24 +3,26 @@
     {
       "confidence" : "high",
       "date" : "2026-12-03",
-      "id" : "2026-12-03-23f412efc6c6",
+      "id" : "2026-12-03-f40d02f590ee",
       "importance" : "high",
       "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "Introducing mid-conversation instructions in the Gemini API",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/developers-tools\/gemini-api-mid-conversation-updates\/"
+        },
         {
           "source_name" : "TLDR AI",
           "title" : "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
           "url" : "https:\/\/tldr.tech\/ai\/2026-12-03"
-        },
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
         }
       ],
-      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
-      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary" : "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "title" : "Introducing mid-conversation instructions in the Gemini API",
       "topics" : [
-        "Gemini"
+        "Gemini",
+        "APIs",
+        "Tooling"
       ]
     },
     {
@@ -62,6 +64,24 @@
     {
       "confidence" : "medium",
       "date" : "2026-12-03",
+      "id" : "2026-12-03-23f412efc6c6",
+      "importance" : "high",
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
+        }
+      ],
+      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
+      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "topics" : [
+        "Gemini"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "date" : "2026-12-03",
       "id" : "2026-12-03-bedd069100f9",
       "importance" : "high",
       "sources" : [
@@ -93,6 +113,24 @@
       "title" : "The demand for frontier intelligence",
       "topics" : [
         "Research"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "date" : "2026-12-03",
+      "id" : "2026-12-03-df5105e2d0c6",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+          "url" : "https:\/\/www.theverge.com\/tech\/1049659\/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "summary" : "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post .",
+      "title" : "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+      "topics" : [
+        "Tooling"
       ]
     },
     {
@@ -185,44 +223,6 @@
       "topics" : [
         "ChatGPT",
         "Workflows"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "date" : "2026-12-03",
-      "id" : "2026-12-03-14afbf3ce3d4",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "Momentic builds software tests that adapt as products change",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/momentic"
-        }
-      ],
-      "summary" : "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "title" : "Momentic builds software tests that adapt as products change",
-      "topics" : [
-        "Agents",
-        "GPT",
-        "Workflows"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "date" : "2026-12-03",
-      "id" : "2026-12-03-8b26540a0003",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/godaddy"
-        }
-      ],
-      "summary" : "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "topics" : [
-        "Coding"
       ]
     },
     {

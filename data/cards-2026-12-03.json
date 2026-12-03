@@ -3,34 +3,36 @@
     {
       "confidence" : "high",
       "consolidation" : {
-        "latest_source_at" : "2026-12-03T00:00:00Z",
+        "latest_source_at" : "2026-12-03T18:00:00Z",
         "message_count" : 2,
         "reason" : "Multiple sources reported the same story.",
         "source_count" : 2
       },
-      "created_at" : "2026-12-03T00:00:00Z",
-      "id" : "2026-12-03-23f412efc6c6",
+      "created_at" : "2026-12-03T18:00:00Z",
+      "id" : "2026-12-03-f40d02f590ee",
       "importance" : "high",
       "key_insights" : [
 
       ],
       "sources" : [
         {
+          "source_name" : "Google AI Blog",
+          "title" : "Introducing mid-conversation instructions in the Gemini API",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/developers-tools\/gemini-api-mid-conversation-updates\/"
+        },
+        {
           "source_name" : "TLDR AI",
           "title" : "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
           "url" : "https:\/\/tldr.tech\/ai\/2026-12-03"
-        },
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
         }
       ],
-      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
+      "summary" : "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "summary_method" : "source-extract",
-      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "title" : "Introducing mid-conversation instructions in the Gemini API",
       "topics" : [
-        "Gemini"
+        "Gemini",
+        "APIs",
+        "Tooling"
       ]
     },
     {
@@ -79,6 +81,28 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-02T19:01:43Z",
+      "id" : "2026-12-03-23f412efc6c6",
+      "importance" : "high",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url" : "https:\/\/www.theverge.com\/tech\/1048977\/google-gemini-4-live-launch"
+        }
+      ],
+      "summary" : "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes.",
+      "summary_method" : "source-extract",
+      "title" : "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "topics" : [
+        "Gemini"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-02T16:00:00Z",
       "id" : "2026-12-03-bedd069100f9",
       "importance" : "high",
@@ -119,6 +143,28 @@
       "title" : "The demand for frontier intelligence",
       "topics" : [
         "Research"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T18:00:00Z",
+      "id" : "2026-12-03-df5105e2d0c6",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+          "url" : "https:\/\/www.theverge.com\/tech\/1049659\/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "summary" : "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post .",
+      "summary_method" : "source-extract",
+      "title" : "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+      "topics" : [
+        "Tooling"
       ]
     },
     {
@@ -232,80 +278,34 @@
         "ChatGPT",
         "Workflows"
       ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-02T00:00:00Z",
-      "id" : "2026-12-03-14afbf3ce3d4",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "Momentic builds software tests that adapt as products change",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/momentic"
-        }
-      ],
-      "summary" : "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "summary_method" : "source-extract",
-      "title" : "Momentic builds software tests that adapt as products change",
-      "topics" : [
-        "Agents",
-        "GPT",
-        "Workflows"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-02T00:00:00Z",
-      "id" : "2026-12-03-8b26540a0003",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/godaddy"
-        }
-      ],
-      "summary" : "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "summary_method" : "source-extract",
-      "title" : "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "topics" : [
-        "Coding"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 5,
-    "summary" : "• Google says its new Gemini 4 voice model is faster — and can speak before you do\n• Amazon bans AI toys that taught kids about bondage and finding knives\n• Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "source_count" : 6,
+    "summary" : "• Introducing mid-conversation instructions in the Gemini API\n• Amazon bans AI toys that taught kids about bondage and finding knives\n• Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-03",
-  "generated_at" : "2026-12-03T17:00:42Z",
+  "generated_at" : "2026-12-03T19:03:36Z",
   "processing_report" : {
-    "generated_at" : "2026-12-03T17:00:46Z",
-    "high_card_count" : 4,
+    "generated_at" : "2026-12-03T19:03:39Z",
+    "high_card_count" : 5,
     "source_reports" : [
       {
         "article_count" : 12,
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-03T17:00:46Z",
+        "processed_at" : "2026-12-03T19:03:39Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-03T17:00:46Z",
+        "processed_at" : "2026-12-03T19:03:39Z",
         "state" : "processed"
       },
       {
@@ -313,7 +313,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-03T17:00:45Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -321,15 +321,15 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-01T19:17:08Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "google-ai-blog",
-        "latest_article_at" : "2026-11-30T17:00:00Z",
+        "latest_article_at" : "2026-12-03T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-03T17:00:45Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -337,7 +337,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -345,7 +345,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-03T15:55:32Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -353,7 +353,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-03T06:03:43Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-03T17:00:44Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -361,7 +361,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -369,7 +369,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -377,7 +377,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -385,7 +385,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-03T14:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
@@ -393,7 +393,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-02T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-03T17:00:45Z",
+        "processed_at" : "2026-12-03T19:03:38Z",
         "state" : "processed"
       },
       {
@@ -401,15 +401,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-03T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
-        "article_count" : 18,
+        "article_count" : 17,
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-03T16:40:08Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:36Z",
         "state" : "processed"
       },
       {
@@ -417,7 +417,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-03T17:00:46Z",
+        "processed_at" : "2026-12-03T19:03:39Z",
         "state" : "processed"
       },
       {
@@ -425,22 +425,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-03T17:00:45Z",
+        "processed_at" : "2026-12-03T19:03:39Z",
         "state" : "processed"
       },
       {
-        "article_count" : 8,
+        "article_count" : 9,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-03T16:24:27Z",
+        "latest_article_at" : "2026-12-03T18:00:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-03T17:00:43Z",
+        "processed_at" : "2026-12-03T19:03:36Z",
         "state" : "processed"
       },
       {
@@ -448,7 +448,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-03T17:00:44Z",
+        "processed_at" : "2026-12-03T19:03:37Z",
         "state" : "empty"
       }
     ],
