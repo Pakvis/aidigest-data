@@ -46,19 +46,20 @@
     {
       "confidence" : "high",
       "date" : "2026-12-04",
-      "id" : "2026-12-04-573c79394ea0",
+      "id" : "2026-12-04-24ae69526cb9",
       "importance" : "medium",
       "sources" : [
         {
-          "source_name" : "Google AI Blog",
-          "title" : "The latest AI news we announced in November 2026",
-          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/google-ai-updates-november-2026\/"
+          "source_name" : "OpenAI News",
+          "title" : "Expanding AI access for California’s public servants",
+          "url" : "https:\/\/openai.com\/index\/expanding-ai-access-california-government"
         }
       ],
-      "summary" : "Here are Google’s latest AI updates from November 2026.",
-      "title" : "The latest AI news we announced in November 2026",
+      "summary" : "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "title" : "Expanding AI access for California’s public servants",
       "topics" : [
-        "AI"
+        "ChatGPT",
+        "Enterprise"
       ]
     },
     {
@@ -118,25 +119,6 @@
     {
       "confidence" : "medium",
       "date" : "2026-12-04",
-      "id" : "2026-12-04-84def7f946b2",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Bitcoin prices plunge after warnings of AI cryptography risks",
-          "url" : "https:\/\/www.theverge.com\/tech\/1049354\/bitcoin-prices-sink-ai-cryptography-security"
-        }
-      ],
-      "summary" : "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk .",
-      "title" : "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "topics" : [
-        "Anthropic",
-        "Pricing"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-04",
       "id" : "2026-12-04-f68bcc790cc7",
       "importance" : "medium",
       "sources" : [
@@ -150,24 +132,6 @@
       "title" : "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "topics" : [
         "Safety"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-04",
-      "id" : "2026-12-04-bbdade2b8b61",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/03\/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties\/"
-        }
-      ],
-      "summary" : "Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "topics" : [
-        "Compute"
       ]
     },
     {
@@ -189,6 +153,61 @@
       ]
     },
     {
+      "confidence" : "high",
+      "date" : "2026-12-04",
+      "id" : "2026-12-04-573c79394ea0",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "The latest AI news we announced in November 2026",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/google-ai-updates-november-2026\/"
+        }
+      ],
+      "summary" : "Here are Google’s latest AI updates from November 2026.",
+      "title" : "The latest AI news we announced in November 2026",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "date" : "2026-12-04",
+      "id" : "2026-12-04-84def7f946b2",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "url" : "https:\/\/www.theverge.com\/tech\/1049354\/bitcoin-prices-sink-ai-cryptography-security"
+        }
+      ],
+      "summary" : "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk .",
+      "title" : "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "topics" : [
+        "Anthropic",
+        "Pricing"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "date" : "2026-12-04",
+      "id" : "2026-12-04-bbdade2b8b61",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/03\/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties\/"
+        }
+      ],
+      "summary" : "Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "topics" : [
+        "Compute"
+      ]
+    },
+    {
       "confidence" : "medium",
       "date" : "2026-12-04",
       "id" : "2026-12-04-bb019cd043d7",
@@ -204,24 +223,6 @@
       "title" : "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "topics" : [
         "Tooling"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-04",
-      "id" : "2026-12-04-535158cb7df1",
-      "importance" : "medium",
-      "sources" : [
-        {
-          "source_name" : "Latent Space",
-          "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-          "url" : "https:\/\/latent.space\/p\/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n\/"
-        }
-      ],
-      "summary" : "On LiveCodeBench v6, the best full-precision 2 -pass configuration is claimed to raise accuracy from 75.8% to 84.8% while cutting generated reasoning\/output tokens by 26.8% , so total layer-passes per answer are slightly reduced despite roughly +30% per-token compute.",
-      "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "topics" : [
-        "AI"
       ]
     },
     {
