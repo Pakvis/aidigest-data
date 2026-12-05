@@ -37,6 +37,28 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-05T19:49:32Z",
+      "id" : "2026-12-05-dd9537dc8494",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1050928\/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ],
+      "summary" : "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "topics" : [
+        "Anthropic"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-04T22:07:35Z",
       "id" : "2026-12-05-9d2749b27157",
       "importance" : "medium",
@@ -126,28 +148,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-03T20:22:46Z",
-      "id" : "2026-12-05-a034a9f4fcbb",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1049817\/openai-chatgpt-human-rights-complaint-climate"
-        }
-      ],
-      "summary" : "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-      "summary_method" : "source-extract",
-      "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-03T21:38:30Z",
       "id" : "2026-12-05-f5d4542dd091",
       "importance" : "medium",
@@ -166,28 +166,6 @@
       "title" : "Amazon tightens safety rules after AI toys teach kids about knives and sex",
       "topics" : [
         "Safety"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-02T20:00:00Z",
-      "id" : "2026-12-05-8cb041127111",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "The demand for frontier intelligence",
-          "url" : "https:\/\/openai.com\/index\/the-demand-for-frontier-intelligence"
-        }
-      ],
-      "summary" : "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "summary_method" : "source-extract",
-      "title" : "The demand for frontier intelligence",
-      "topics" : [
-        "Research"
       ]
     },
     {
@@ -230,6 +208,28 @@
       "summary" : "Here are Google’s latest AI updates from November 2026.",
       "summary_method" : "source-extract",
       "title" : "The latest AI news we announced in November 2026",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T20:22:46Z",
+      "id" : "2026-12-05-a034a9f4fcbb",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1049817\/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "summary" : "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
       "topics" : [
         "AI"
       ]
@@ -283,13 +283,13 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 7,
-    "summary" : "• Introducing mid-conversation instructions in the Gemini API\n• TSMC adds $100B to Arizona factory because everyone is thirsty for chips\n• OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary" : "• Introducing mid-conversation instructions in the Gemini API\n• OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n• TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-05",
-  "generated_at" : "2026-12-05T19:02:42Z",
+  "generated_at" : "2026-12-05T21:00:51Z",
   "processing_report" : {
-    "generated_at" : "2026-12-05T19:02:45Z",
+    "generated_at" : "2026-12-05T21:00:54Z",
     "high_card_count" : 1,
     "source_reports" : [
       {
@@ -297,14 +297,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-05T19:02:45Z",
+        "processed_at" : "2026-12-05T21:00:54Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-05T19:02:44Z",
+        "processed_at" : "2026-12-05T21:00:53Z",
         "state" : "processed"
       },
       {
@@ -312,7 +312,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -320,7 +320,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-04T22:52:03Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -328,7 +328,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-03T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -336,7 +336,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -344,7 +344,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-04T15:30:06Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -352,7 +352,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-05T02:53:58Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -360,7 +360,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-05T19:02:42Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -368,7 +368,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -376,7 +376,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-05T19:02:42Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -384,7 +384,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-05T09:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -392,7 +392,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-05T14:00:00Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-05T19:02:44Z",
+        "processed_at" : "2026-12-05T21:00:53Z",
         "state" : "processed"
       },
       {
@@ -400,15 +400,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-04T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 16,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-05T18:51:03Z",
+        "latest_article_at" : "2026-12-05T20:22:40Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-05T19:02:42Z",
+        "processed_at" : "2026-12-05T21:00:51Z",
         "state" : "processed"
       },
       {
@@ -416,7 +416,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-05T19:02:45Z",
+        "processed_at" : "2026-12-05T21:00:54Z",
         "state" : "processed"
       },
       {
@@ -424,22 +424,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-05T19:02:44Z",
+        "processed_at" : "2026-12-05T21:00:53Z",
         "state" : "processed"
       },
       {
         "article_count" : 8,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-05T15:00:00Z",
+        "latest_article_at" : "2026-12-05T19:49:32Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-05T19:02:42Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "processed"
       },
       {
@@ -447,7 +447,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-05T19:02:43Z",
+        "processed_at" : "2026-12-05T21:00:52Z",
         "state" : "empty"
       }
     ],
