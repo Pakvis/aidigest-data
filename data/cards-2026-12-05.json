@@ -1,0 +1,456 @@
+{
+  "cards" : [
+    {
+      "confidence" : "high",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-03T18:00:00Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-03T18:00:00Z",
+      "id" : "2026-12-05-2a008a24d7de",
+      "importance" : "high",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "Introducing mid-conversation instructions in the Gemini API",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/developers-tools\/gemini-api-mid-conversation-updates\/"
+        },
+        {
+          "source_name" : "TLDR AI",
+          "title" : "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+          "url" : "https:\/\/tldr.tech\/ai\/2026-12-03"
+        }
+      ],
+      "summary" : "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "summary_method" : "source-extract",
+      "title" : "Introducing mid-conversation instructions in the Gemini API",
+      "topics" : [
+        "Gemini",
+        "APIs",
+        "Tooling"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T16:24:27Z",
+      "id" : "2026-12-05-d3f5b55e0f22",
+      "importance" : "high",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Amazon bans AI toys that taught kids about bondage and finding knives",
+          "url" : "https:\/\/www.theverge.com\/tech\/1049434\/amazon-ai-chatbot-toys-removed-safety-concerns"
+        }
+      ],
+      "summary" : "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapproved chatbot toys that are targeted at children from its website.",
+      "summary_method" : "source-extract",
+      "title" : "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-04T16:00:00Z",
+      "id" : "2026-12-05-ee16d0010830",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "Expanding AI access for California’s public servants",
+          "url" : "https:\/\/openai.com\/index\/expanding-ai-access-california-government"
+        }
+      ],
+      "summary" : "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "summary_method" : "source-extract",
+      "title" : "Expanding AI access for California’s public servants",
+      "topics" : [
+        "ChatGPT",
+        "Enterprise"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-04T13:57:34Z",
+      "id" : "2026-12-05-5daf3e6937d9",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "DoorDash systems were hacked using ‘automated AI tools’",
+          "url" : "https:\/\/www.theverge.com\/tech\/1050304\/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ],
+      "summary" : "According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said.",
+      "summary_method" : "source-extract",
+      "title" : "DoorDash systems were hacked using ‘automated AI tools’",
+      "topics" : [
+        "Tooling"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-04T22:07:35Z",
+      "id" : "2026-12-05-9d2749b27157",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/04\/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips\/"
+        }
+      ],
+      "summary" : "TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "summary_method" : "source-extract",
+      "title" : "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "topics" : [
+        "Compute"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-04T21:02:42Z",
+      "id" : "2026-12-05-1d2d8868c225",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/04\/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says\/"
+        }
+      ],
+      "summary" : "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "topics" : [
+        "Research"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-03T17:00:00Z",
+      "id" : "2026-12-05-0101ab12675d",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "The latest AI news we announced in November 2026",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/google-ai-updates-november-2026\/"
+        }
+      ],
+      "summary" : "Here are Google’s latest AI updates from November 2026.",
+      "summary_method" : "source-extract",
+      "title" : "The latest AI news we announced in November 2026",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T20:22:46Z",
+      "id" : "2026-12-05-a034a9f4fcbb",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1049817\/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "summary" : "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI slapped with a human rights complaint over its climate pollution",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T18:00:00Z",
+      "id" : "2026-12-05-98926fd541d1",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Google has a new game-making tool for ‘co-creation’ with AI",
+          "url" : "https:\/\/www.theverge.com\/tech\/1049659\/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "summary" : "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post .",
+      "summary_method" : "source-extract",
+      "title" : "Google has a new game-making tool for ‘co-creation’ with AI",
+      "topics" : [
+        "Tooling"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T21:38:30Z",
+      "id" : "2026-12-05-f5d4542dd091",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Ars Technica AI",
+          "title" : "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "url" : "https:\/\/arstechnica.com\/ai\/2026\/12\/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex\/"
+        }
+      ],
+      "summary" : "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and\/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.",
+      "summary_method" : "source-extract",
+      "title" : "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "topics" : [
+        "Safety"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T15:48:02Z",
+      "id" : "2026-12-05-73a338c41e76",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/03\/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties\/"
+        }
+      ],
+      "summary" : "Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "summary_method" : "source-extract",
+      "title" : "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "topics" : [
+        "Compute"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-03T06:03:43Z",
+      "id" : "2026-12-05-95dc58e89371",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Latent Space",
+          "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+          "url" : "https:\/\/latent.space\/p\/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n\/"
+        }
+      ],
+      "summary" : "On LiveCodeBench v6, the best full-precision 2 -pass configuration is claimed to raise accuracy from 75.8% to 84.8% while cutting generated reasoning\/output tokens by 26.8% , so total layer-passes per answer are slightly reduced despite roughly +30% per-token compute.",
+      "summary_method" : "source-extract",
+      "title" : "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "topics" : [
+        "AI"
+      ]
+    }
+  ],
+  "count" : 12,
+  "daily_summary" : {
+    "headline" : "At a glance",
+    "source_count" : 7,
+    "summary" : "• Introducing mid-conversation instructions in the Gemini API\n• Amazon bans AI toys that taught kids about bondage and finding knives\n• Expanding AI access for California’s public servants",
+    "watch" : "Read the original articles for full context."
+  },
+  "date" : "2026-12-05",
+  "generated_at" : "2026-12-05T05:01:59Z",
+  "processing_report" : {
+    "generated_at" : "2026-12-05T05:02:02Z",
+    "high_card_count" : 2,
+    "source_reports" : [
+      {
+        "article_count" : 11,
+        "id" : "ai-breakfast",
+        "latest_article_at" : "2026-12-02T15:54:13Z",
+        "name" : "AI Breakfast",
+        "processed_at" : "2026-12-05T05:02:02Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 12,
+        "id" : "ai-daily-brief",
+        "name" : "AI Daily Brief",
+        "processed_at" : "2026-12-05T05:02:01Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 80,
+        "id" : "ai-news",
+        "latest_article_at" : "2026-09-09T05:44:39Z",
+        "name" : "AI News (Swyx)",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 17,
+        "id" : "ars-technica-ai",
+        "latest_article_at" : "2026-12-04T22:52:03Z",
+        "name" : "Ars Technica AI",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 20,
+        "id" : "google-ai-blog",
+        "latest_article_at" : "2026-12-03T18:00:00Z",
+        "name" : "Google AI Blog",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 80,
+        "id" : "deepmind-blog",
+        "latest_article_at" : "2026-12-01T17:01:46Z",
+        "name" : "Google DeepMind",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 80,
+        "id" : "huggingface-blog",
+        "latest_article_at" : "2026-12-04T15:30:06Z",
+        "name" : "Hugging Face Blog",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 20,
+        "id" : "latent-space",
+        "latest_article_at" : "2026-12-05T02:53:58Z",
+        "name" : "Latent Space",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 10,
+        "id" : "microsoft-ai-blog",
+        "latest_article_at" : "2026-11-17T18:36:03Z",
+        "name" : "Microsoft AI Blog",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 80,
+        "id" : "mistral-news",
+        "latest_article_at" : "2026-12-03T12:00:09Z",
+        "name" : "Mistral AI",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 20,
+        "id" : "one-useful-thing",
+        "latest_article_at" : "2026-11-30T22:03:20Z",
+        "name" : "One Useful Thing",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 80,
+        "id" : "openai-news",
+        "latest_article_at" : "2026-12-04T16:00:00Z",
+        "name" : "OpenAI News",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 6,
+        "id" : "superhuman-ai",
+        "latest_article_at" : "2026-12-04T12:02:57Z",
+        "name" : "Superhuman AI",
+        "processed_at" : "2026-12-05T05:02:01Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 20,
+        "id" : "tldr-ai",
+        "latest_article_at" : "2026-12-04T00:00:00Z",
+        "name" : "TLDR AI",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 17,
+        "id" : "techcrunch-ai",
+        "latest_article_at" : "2026-12-05T01:29:08Z",
+        "name" : "TechCrunch AI",
+        "processed_at" : "2026-12-05T05:01:59Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 12,
+        "id" : "the-ai-report",
+        "latest_article_at" : "2026-10-27T11:01:00Z",
+        "name" : "The AI Report",
+        "processed_at" : "2026-12-05T05:02:02Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 20,
+        "id" : "algorithmic-bridge",
+        "latest_article_at" : "2026-12-03T14:40:52Z",
+        "name" : "The Algorithmic Bridge",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 7,
+        "id" : "the-neuron-daily",
+        "name" : "The Neuron Daily",
+        "processed_at" : "2026-12-05T05:02:01Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 8,
+        "id" : "the-verge-ai",
+        "latest_article_at" : "2026-12-04T13:57:34Z",
+        "name" : "The Verge AI",
+        "processed_at" : "2026-12-05T05:01:59Z",
+        "state" : "processed"
+      },
+      {
+        "article_count" : 0,
+        "id" : "aireport-nl",
+        "message" : "Source returned no usable AI articles.",
+        "name" : "AI Report (NL)",
+        "processed_at" : "2026-12-05T05:02:00Z",
+        "state" : "empty"
+      }
+    ],
+    "state" : "complete"
+  }
+}
