@@ -1,6 +1,28 @@
 {
   "cards" : [
     {
+      "confidence" : "high",
+      "created_at" : "2026-12-07T18:00:00Z",
+      "id" : "2026-12-07-517c6b7ff49a",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/developers-tools\/kaggle-ai-evaluation-intensive-course-january-2027\/"
+        }
+      ],
+      "summary" : "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "summary_method" : "source-extract",
+      "title" : "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "topics" : [
+        "Benchmarks"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-12-07T17:52:54Z",
       "id" : "2026-12-07-da94e8ec5c89",
@@ -134,28 +156,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-04T21:02:42Z",
-      "id" : "2026-12-07-cf2b979d1933",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/04\/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says\/"
-        }
-      ],
-      "summary" : "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "summary_method" : "source-extract",
-      "title" : "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "topics" : [
-        "Research"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-07T18:26:12Z",
       "id" : "2026-12-07-5d8e87344358",
       "importance" : "low",
@@ -200,28 +200,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-06T19:11:59Z",
-      "id" : "2026-12-07-9eb57eb063c4",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Apple could build an App Store for AI agents",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1051081\/apple-ai-agent-app-store"
-        }
-      ],
-      "summary" : "There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into.",
-      "summary_method" : "source-extract",
-      "title" : "Apple could build an App Store for AI agents",
-      "topics" : [
-        "Agents"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-07T16:00:39Z",
       "id" : "2026-12-07-53dfba58a623",
       "importance" : "low",
@@ -244,8 +222,8 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-07T15:47:33Z",
-      "id" : "2026-12-07-e9d89259dad0",
+      "created_at" : "2026-12-07T20:00:00Z",
+      "id" : "2026-12-07-b3fe2ebc4908",
       "importance" : "low",
       "key_insights" : [
 
@@ -253,13 +231,35 @@
       "sources" : [
         {
           "source_name" : "TechCrunch AI",
-          "title" : "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+          "title" : "Suno wants to redefine what counts as AI-generated music with new label",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/07\/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label\/"
+        }
+      ],
+      "summary" : "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "summary_method" : "source-extract",
+      "title" : "Suno wants to redefine what counts as AI-generated music with new label",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-07T15:47:33Z",
+      "id" : "2026-12-07-c33cb28427ea",
+      "importance" : "low",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
           "url" : "https:\/\/techcrunch.com\/2026\/12\/07\/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations\/"
         }
       ],
       "summary" : "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "summary_method" : "source-extract",
-      "title" : "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title" : "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "topics" : [
         "ChatGPT"
       ]
@@ -268,14 +268,14 @@
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 4,
-    "summary" : "• Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious\n• Cohere updates its open source transcription model, launches a nano version\n• QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "source_count" : 5,
+    "summary" : "• Join Google and Kaggle’s new AI Evaluation Intensive\n• Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious\n• Cohere updates its open source transcription model, launches a nano version",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-07",
-  "generated_at" : "2026-12-07T19:01:28Z",
+  "generated_at" : "2026-12-07T21:03:04Z",
   "processing_report" : {
-    "generated_at" : "2026-12-07T19:01:31Z",
+    "generated_at" : "2026-12-07T21:03:08Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
@@ -283,14 +283,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-07T19:01:31Z",
+        "processed_at" : "2026-12-07T21:03:08Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-07T19:01:31Z",
+        "processed_at" : "2026-12-07T21:03:07Z",
         "state" : "processed"
       },
       {
@@ -298,7 +298,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -306,15 +306,15 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-07T17:52:54Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "google-ai-blog",
-        "latest_article_at" : "2026-12-03T18:00:00Z",
+        "latest_article_at" : "2026-12-07T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
@@ -322,7 +322,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -330,7 +330,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-07T00:00:00Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -338,7 +338,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-06T21:52:58Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -346,7 +346,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
@@ -354,7 +354,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -362,7 +362,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
@@ -370,7 +370,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-05T09:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "processed"
       },
       {
@@ -378,7 +378,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-07T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-07T19:01:31Z",
+        "processed_at" : "2026-12-07T21:03:07Z",
         "state" : "processed"
       },
       {
@@ -386,15 +386,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-07T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
-        "article_count" : 15,
+        "article_count" : 16,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-07T15:47:33Z",
+        "latest_article_at" : "2026-12-07T20:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
@@ -402,7 +402,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-07T19:01:31Z",
+        "processed_at" : "2026-12-07T21:03:08Z",
         "state" : "processed"
       },
       {
@@ -410,14 +410,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-07T19:01:31Z",
+        "processed_at" : "2026-12-07T21:03:07Z",
         "state" : "processed"
       },
       {
@@ -425,7 +425,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-07T18:26:12Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:05Z",
         "state" : "processed"
       },
       {
@@ -433,7 +433,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-07T19:01:29Z",
+        "processed_at" : "2026-12-07T21:03:06Z",
         "state" : "empty"
       }
     ],
