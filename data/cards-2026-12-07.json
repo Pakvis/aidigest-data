@@ -2,6 +2,28 @@
   "cards" : [
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-07T13:00:00Z",
+      "id" : "2026-12-07-9e1b9285ab7b",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/07\/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety\/"
+        }
+      ],
+      "summary" : "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "summary_method" : "source-extract",
+      "title" : "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-06T21:52:58Z",
       "id" : "2026-12-07-0b2ac8b89da6",
       "importance" : "medium",
@@ -135,6 +157,28 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-07T12:30:00Z",
+      "id" : "2026-12-07-0c616ae1cfe7",
+      "importance" : "low",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Welcome to the age of AI paranoia",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1049105\/shrek-5-dragon-ai-paranoia"
+        }
+      ],
+      "summary" : "But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.",
+      "summary_method" : "source-extract",
+      "title" : "Welcome to the age of AI paranoia",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-06T19:11:59Z",
       "id" : "2026-12-07-9eb57eb063c4",
       "importance" : "low",
@@ -220,75 +264,19 @@
       "topics" : [
         "AI"
       ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-06T16:32:36Z",
-      "id" : "2026-12-07-e3632b4647e6",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/06\/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible\/"
-        }
-      ],
-      "summary" : "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”.",
-      "summary_method" : "source-extract",
-      "title" : "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "topics" : [
-        "Tooling"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "consolidation" : {
-        "latest_source_at" : "2026-12-05T20:22:40Z",
-        "message_count" : 2,
-        "reason" : "Multiple sources reported the same story.",
-        "source_count" : 2
-      },
-      "created_at" : "2026-12-05T20:22:40Z",
-      "id" : "2026-12-07-53262ed96b82",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/05\/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat\/"
-        },
-        {
-          "source_name" : "OpenAI News",
-          "title" : "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url" : "https:\/\/openai.com\/index\/joint-statement-recent-advances-cryptography"
-        }
-      ],
-      "summary" : "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "summary_method" : "source-extract",
-      "title" : "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "topics" : [
-        "Anthropic",
-        "Research"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 4,
-    "summary" : "• The Case for AI Systems Engineering\n• OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n• Expanding AI access for California’s public servants",
+    "summary" : "• QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety\n• The Case for AI Systems Engineering\n• OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-07",
-  "generated_at" : "2026-12-07T11:03:20Z",
+  "generated_at" : "2026-12-07T13:05:09Z",
   "processing_report" : {
-    "generated_at" : "2026-12-07T11:03:24Z",
+    "generated_at" : "2026-12-07T13:05:12Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
@@ -296,14 +284,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-07T11:03:24Z",
+        "processed_at" : "2026-12-07T13:05:12Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-07T11:03:23Z",
+        "processed_at" : "2026-12-07T13:05:12Z",
         "state" : "processed"
       },
       {
@@ -311,7 +299,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-07T11:03:22Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -319,7 +307,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-04T22:52:03Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -327,7 +315,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-03T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
@@ -335,7 +323,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -343,7 +331,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-04T15:30:06Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-07T11:03:22Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -351,7 +339,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-06T21:52:58Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-07T11:03:22Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -359,7 +347,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
@@ -367,7 +355,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -375,7 +363,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
@@ -383,15 +371,15 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-05T09:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "processed"
       },
       {
         "article_count" : 5,
         "id" : "superhuman-ai",
-        "latest_article_at" : "2026-12-05T14:00:00Z",
+        "latest_article_at" : "2026-12-07T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-07T11:03:22Z",
+        "processed_at" : "2026-12-07T13:05:11Z",
         "state" : "processed"
       },
       {
@@ -399,15 +387,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-04T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
         "article_count" : 15,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-06T21:42:49Z",
+        "latest_article_at" : "2026-12-07T13:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
@@ -415,7 +403,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-07T11:03:23Z",
+        "processed_at" : "2026-12-07T13:05:12Z",
         "state" : "processed"
       },
       {
@@ -423,22 +411,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-07T11:03:23Z",
+        "processed_at" : "2026-12-07T13:05:12Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-06T19:11:59Z",
+        "latest_article_at" : "2026-12-07T12:30:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:09Z",
         "state" : "processed"
       },
       {
@@ -446,7 +434,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-07T11:03:21Z",
+        "processed_at" : "2026-12-07T13:05:10Z",
         "state" : "empty"
       }
     ],
