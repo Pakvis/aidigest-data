@@ -2,6 +2,28 @@
   "cards" : [
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-07T14:00:00Z",
+      "id" : "2026-12-07-4294b033bf35",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Cohere updates its open-source transcription model, launches a nano version",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/07\/cohere-updates-its-open-source-transcription-model-launches-a-nano-version\/"
+        }
+      ],
+      "summary" : "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "summary_method" : "source-extract",
+      "title" : "Cohere updates its open-source transcription model, launches a nano version",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-07T13:00:00Z",
       "id" : "2026-12-07-9e1b9285ab7b",
       "importance" : "medium",
@@ -87,28 +109,6 @@
       "topics" : [
         "ChatGPT",
         "Enterprise"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-04T13:57:34Z",
-      "id" : "2026-12-07-157dd08cd1e8",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "DoorDash systems were hacked using ‘automated AI tools’",
-          "url" : "https:\/\/www.theverge.com\/tech\/1050304\/doordash-november-cyberattack-ai-tools-data-breach"
-        }
-      ],
-      "summary" : "According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said.",
-      "summary_method" : "source-extract",
-      "title" : "DoorDash systems were hacked using ‘automated AI tools’",
-      "topics" : [
-        "Tooling"
       ]
     },
     {
@@ -270,13 +270,13 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 4,
-    "summary" : "• QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety\n• The Case for AI Systems Engineering\n• OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary" : "• Cohere updates its open-source transcription model, launches a nano version\n• QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety\n• The Case for AI Systems Engineering",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-07",
-  "generated_at" : "2026-12-07T13:05:09Z",
+  "generated_at" : "2026-12-07T15:02:11Z",
   "processing_report" : {
-    "generated_at" : "2026-12-07T13:05:12Z",
+    "generated_at" : "2026-12-07T15:02:14Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
@@ -284,14 +284,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-02T15:54:13Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-07T13:05:12Z",
+        "processed_at" : "2026-12-07T15:02:14Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-07T13:05:12Z",
+        "processed_at" : "2026-12-07T15:02:14Z",
         "state" : "processed"
       },
       {
@@ -299,7 +299,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -307,7 +307,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-04T22:52:03Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -315,7 +315,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-03T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -323,7 +323,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -331,7 +331,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-04T15:30:06Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -339,7 +339,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-06T21:52:58Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -347,7 +347,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-11-17T18:36:03Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -355,7 +355,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -363,7 +363,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -371,7 +371,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-05T09:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
@@ -379,23 +379,23 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-07T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-07T13:05:11Z",
+        "processed_at" : "2026-12-07T15:02:13Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "tldr-ai",
-        "latest_article_at" : "2026-12-04T00:00:00Z",
+        "latest_article_at" : "2026-12-07T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
         "article_count" : 15,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-07T13:00:00Z",
+        "latest_article_at" : "2026-12-07T14:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:11Z",
         "state" : "processed"
       },
       {
@@ -403,7 +403,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-07T13:05:12Z",
+        "processed_at" : "2026-12-07T15:02:14Z",
         "state" : "processed"
       },
       {
@@ -411,14 +411,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-07T13:05:12Z",
+        "processed_at" : "2026-12-07T15:02:14Z",
         "state" : "processed"
       },
       {
@@ -426,7 +426,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-07T12:30:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-07T13:05:09Z",
+        "processed_at" : "2026-12-07T15:02:11Z",
         "state" : "processed"
       },
       {
@@ -434,7 +434,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-07T13:05:10Z",
+        "processed_at" : "2026-12-07T15:02:12Z",
         "state" : "empty"
       }
     ],
