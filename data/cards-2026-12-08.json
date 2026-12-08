@@ -2,8 +2,30 @@
   "cards" : [
     {
       "confidence" : "high",
+      "created_at" : "2026-12-08T05:00:00Z",
+      "id" : "2026-12-08-7942d9a71484",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "Millennium expands access to OpenAI models and expertise",
+          "url" : "https:\/\/openai.com\/index\/millennium-expands-openai-access"
+        }
+      ],
+      "summary" : "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+      "summary_method" : "source-extract",
+      "title" : "Millennium expands access to OpenAI models and expertise",
+      "topics" : [
+        "ChatGPT"
+      ]
+    },
+    {
+      "confidence" : "high",
       "created_at" : "2026-12-08T12:00:02Z",
-      "id" : "2026-12-08-41f9964b38f5",
+      "id" : "2026-12-08-c8ad0510d8a2",
       "importance" : "medium",
       "key_insights" : [
 
@@ -11,13 +33,13 @@
       "sources" : [
         {
           "source_name" : "Microsoft AI Blog",
-          "title" : "AI safety can’t waitWe need bold action now to protect the public",
+          "title" : "AI safety can’t wait—We need bold action now to protect the public",
           "url" : "https:\/\/blogs.microsoft.com\/blog\/2026\/12\/08\/ai-safety-cant-wait\/"
         }
       ],
-      "summary" : "The post AI safety can’t wait We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
+      "summary" : "The post AI safety can’t wait &mdash;We need bold action now to protect the public appeared first on The Official Microsoft Blog .",
       "summary_method" : "source-extract",
-      "title" : "AI safety can’t waitWe need bold action now to protect the public",
+      "title" : "AI safety can’t wait—We need bold action now to protect the public",
       "topics" : [
         "Safety"
       ]
@@ -236,8 +258,8 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-07T16:00:39Z",
-      "id" : "2026-12-08-4b9574b005fb",
+      "created_at" : "2026-12-08T14:30:39Z",
+      "id" : "2026-12-08-199efcdf12d6",
       "importance" : "low",
       "key_insights" : [
 
@@ -245,51 +267,29 @@
       "sources" : [
         {
           "source_name" : "Ars Technica AI",
-          "title" : "Ars Live: How to make sure AI benefits society",
+          "title" : "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
           "url" : "https:\/\/arstechnica.com\/staff\/2026\/12\/ars-live-how-to-make-sure-ai-benefits-society\/"
         }
       ],
       "summary" : "On December 8, Ars will be fortunate to have Alondra Nelson share her thoughts on what might be done to better align AI developments with the needs of society.",
       "summary_method" : "source-extract",
-      "title" : "Ars Live: How to make sure AI benefits society",
+      "title" : "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
       "topics" : [
         "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-07T23:21:34Z",
-      "id" : "2026-12-08-29e9218edd7c",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Instinct and DoorDash team up for agent-led deliveries",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/07\/instinct-and-doordash-team-up-for-agent-led-deliveries\/"
-        }
-      ],
-      "summary" : "A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "summary_method" : "source-extract",
-      "title" : "Instinct and DoorDash team up for agent-led deliveries",
-      "topics" : [
-        "Agents"
       ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 7,
-    "summary" : "• AI safety can’t waitWe need bold action now to protect the public\n• Join Google and Kaggle’s new AI Evaluation Intensive\n• Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "source_count" : 8,
+    "summary" : "• Millennium expands access to OpenAI models and expertise\n• AI safety can’t wait—We need bold action now to protect the public\n• Join Google and Kaggle’s new AI Evaluation Intensive",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-08",
-  "generated_at" : "2026-12-08T13:02:35Z",
+  "generated_at" : "2026-12-08T15:04:34Z",
   "processing_report" : {
-    "generated_at" : "2026-12-08T13:02:38Z",
+    "generated_at" : "2026-12-08T15:04:38Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
@@ -297,14 +297,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-08T03:26:42Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-08T13:02:38Z",
+        "processed_at" : "2026-12-08T15:04:38Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-08T13:02:37Z",
+        "processed_at" : "2026-12-08T15:04:37Z",
         "state" : "processed"
       },
       {
@@ -312,15 +312,15 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 17,
         "id" : "ars-technica-ai",
-        "latest_article_at" : "2026-12-07T17:52:54Z",
+        "latest_article_at" : "2026-12-08T14:30:39Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -328,7 +328,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-07T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -336,7 +336,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-01T17:01:46Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -344,15 +344,15 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-08T00:00:00Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "latent-space",
-        "latest_article_at" : "2026-12-08T04:26:52Z",
+        "latest_article_at" : "2026-12-08T15:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -360,7 +360,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -368,7 +368,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -376,15 +376,15 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "openai-news",
-        "latest_article_at" : "2026-12-05T09:00:00Z",
+        "latest_article_at" : "2026-12-08T05:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -392,23 +392,23 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-07T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-08T13:02:37Z",
+        "processed_at" : "2026-12-08T15:04:37Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "tldr-ai",
-        "latest_article_at" : "2026-12-07T00:00:00Z",
+        "latest_article_at" : "2026-12-08T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 17,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-08T11:00:00Z",
+        "latest_article_at" : "2026-12-08T15:01:22Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -416,7 +416,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-08T13:02:38Z",
+        "processed_at" : "2026-12-08T15:04:38Z",
         "state" : "processed"
       },
       {
@@ -424,22 +424,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-03T14:40:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-08T13:02:37Z",
+        "processed_at" : "2026-12-08T15:04:37Z",
         "state" : "processed"
       },
       {
-        "article_count" : 7,
+        "article_count" : 6,
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-07T18:26:12Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-08T13:02:35Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "processed"
       },
       {
@@ -447,7 +447,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-08T13:02:36Z",
+        "processed_at" : "2026-12-08T15:04:35Z",
         "state" : "empty"
       }
     ],
