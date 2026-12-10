@@ -1,6 +1,28 @@
 {
   "cards" : [
     {
+      "confidence" : "high",
+      "created_at" : "2026-12-10T17:00:00Z",
+      "id" : "2026-12-10-e68b2d435f91",
+      "importance" : "high",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "New updates to SynthID Detector",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/new-updates-to-synthid-detector\/"
+        }
+      ],
+      "summary" : "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+      "summary_method" : "source-extract",
+      "title" : "New updates to SynthID Detector",
+      "topics" : [
+        "APIs"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-12-09T17:50:19Z",
       "id" : "2026-12-10-4e6d7e5116a4",
@@ -25,23 +47,18 @@
     {
       "confidence" : "high",
       "consolidation" : {
-        "latest_source_at" : "2026-12-10T14:00:00Z",
-        "message_count" : 4,
+        "latest_source_at" : "2026-12-10T00:00:00Z",
+        "message_count" : 2,
         "reason" : "Multiple sources reported the same story.",
-        "source_count" : 4
+        "source_count" : 2
       },
-      "created_at" : "2026-12-10T14:00:00Z",
+      "created_at" : "2026-12-10T00:00:00Z",
       "id" : "2026-12-10-fdb1580ca9e0",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
-        {
-          "source_name" : "Latent Space",
-          "title" : "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-          "url" : "https:\/\/latent.space\/p\/decision-models-security\/"
-        },
         {
           "source_name" : "TLDR AI",
           "title" : "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
@@ -51,11 +68,6 @@
           "source_name" : "The Verge AI",
           "title" : "Google is rolling out its Gemini AI agent for work",
           "url" : "https:\/\/www.theverge.com\/tech\/1052532\/google-gemini-ai-agent-work-minis"
-        },
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/09\/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work\/"
         }
       ],
       "summary" : "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another.",
@@ -69,25 +81,57 @@
     },
     {
       "confidence" : "high",
-      "created_at" : "2026-12-09T18:00:00Z",
-      "id" : "2026-12-10-880c9e247bca",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-10T18:49:39Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-10T18:49:39Z",
+      "id" : "2026-12-10-097ab117020a",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "OpenAI News",
-          "title" : "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "url" : "https:\/\/openai.com\/index\/violence-interventions-in-chatgpt"
+          "source_name" : "TechCrunch AI",
+          "title" : "Gemini in Chrome can now automatically apply saved AI skills",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/10\/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills\/"
+        },
+        {
+          "source_name" : "Latent Space",
+          "title" : "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+          "url" : "https:\/\/latent.space\/p\/decision-models-security\/"
         }
       ],
-      "summary" : "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summary" : "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "summary_method" : "source-extract",
-      "title" : "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "title" : "Gemini in Chrome can now automatically apply saved AI skills",
       "topics" : [
-        "Moonshot AI",
-        "ChatGPT"
+        "Gemini"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-10T17:00:00Z",
+      "id" : "2026-12-10-da37ba876277",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "Playground is expanding to more countries and languages around the world.",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/playground-expansion\/"
+        }
+      ],
+      "summary" : "Google Playground expands to 30+ new countries and 40+ languages.",
+      "summary_method" : "source-extract",
+      "title" : "Playground is expanding to more countries and languages around the world.",
+      "topics" : [
+        "AI"
       ]
     },
     {
@@ -224,8 +268,8 @@
     },
     {
       "confidence" : "high",
-      "created_at" : "2026-12-09T16:00:00Z",
-      "id" : "2026-12-10-2c3097a8bd1d",
+      "created_at" : "2026-12-09T18:00:00Z",
+      "id" : "2026-12-10-880c9e247bca",
       "importance" : "medium",
       "key_insights" : [
 
@@ -233,62 +277,16 @@
       "sources" : [
         {
           "source_name" : "OpenAI News",
-          "title" : "How Mazda and OpenAI are rethinking automotive design with Astra",
-          "url" : "https:\/\/openai.com\/index\/mazda-openai-automotive-design-astra"
+          "title" : "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url" : "https:\/\/openai.com\/index\/violence-interventions-in-chatgpt"
         }
       ],
-      "summary" : "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "summary" : "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "summary_method" : "source-extract",
-      "title" : "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title" : "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "topics" : [
-        "Design",
-        "Agents",
-        "Research"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-09T09:00:00Z",
-      "id" : "2026-12-10-3681a23388c2",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How much water and electricity does AI use?",
-          "url" : "https:\/\/openai.com\/index\/how-much-water-and-electricity-does-ai-use"
-        }
-      ],
-      "summary" : "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
-      "summary_method" : "source-extract",
-      "title" : "How much water and electricity does AI use?",
-      "topics" : [
-        "ChatGPT",
-        "Research"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-09T17:00:00Z",
-      "id" : "2026-12-10-dd202045b44d",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "Google AI Blog",
-          "title" : "We’re co-designing an AI research assistant for policymakers.",
-          "url" : "https:\/\/blog.google\/innovation-and-ai\/models-and-research\/google-research\/policy-compass-south-africa-ai-research\/"
-        }
-      ],
-      "summary" : "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
-      "summary_method" : "source-extract",
-      "title" : "We’re co-designing an AI research assistant for policymakers.",
-      "topics" : [
-        "Research"
+        "Moonshot AI",
+        "ChatGPT"
       ]
     }
   ],
@@ -296,28 +294,28 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 6,
-    "summary" : "• As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n• Google is rolling out its Gemini AI agent for work\n• OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "summary" : "• New updates to SynthID Detector\n• As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n• Google is rolling out its Gemini AI agent for work",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-10",
-  "generated_at" : "2026-12-10T17:04:44Z",
+  "generated_at" : "2026-12-10T19:02:51Z",
   "processing_report" : {
-    "generated_at" : "2026-12-10T17:04:48Z",
-    "high_card_count" : 1,
+    "generated_at" : "2026-12-10T19:02:54Z",
+    "high_card_count" : 2,
     "source_reports" : [
       {
-        "article_count" : 9,
+        "article_count" : 10,
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-08T03:26:42Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-10T17:04:48Z",
+        "processed_at" : "2026-12-10T19:02:54Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-10T17:04:47Z",
+        "processed_at" : "2026-12-10T19:02:54Z",
         "state" : "processed"
       },
       {
@@ -325,7 +323,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -333,31 +331,31 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-08T19:44:47Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "google-ai-blog",
-        "latest_article_at" : "2026-12-10T16:00:00Z",
+        "latest_article_at" : "2026-12-10T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "deepmind-blog",
-        "latest_article_at" : "2026-12-10T13:59:25Z",
+        "latest_article_at" : "2026-12-10T17:06:40Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-12-10T15:05:52Z",
+        "latest_article_at" : "2026-12-10T18:37:56Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -365,7 +363,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-10T14:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -373,7 +371,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -381,7 +379,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -389,7 +387,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -397,7 +395,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-10T15:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -405,7 +403,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-10T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-10T17:04:47Z",
+        "processed_at" : "2026-12-10T19:02:54Z",
         "state" : "processed"
       },
       {
@@ -413,15 +411,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-10T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 17,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-10T16:39:55Z",
+        "latest_article_at" : "2026-12-10T18:49:39Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:51Z",
         "state" : "processed"
       },
       {
@@ -429,7 +427,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-10T17:04:47Z",
+        "processed_at" : "2026-12-10T19:02:54Z",
         "state" : "processed"
       },
       {
@@ -437,22 +435,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-08T17:19:23Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-10T17:04:47Z",
+        "processed_at" : "2026-12-10T19:02:53Z",
         "state" : "processed"
       },
       {
-        "article_count" : 8,
+        "article_count" : 7,
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-10T15:00:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-10T17:04:45Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "processed"
       },
       {
@@ -460,7 +458,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-10T17:04:46Z",
+        "processed_at" : "2026-12-10T19:02:52Z",
         "state" : "empty"
       }
     ],
