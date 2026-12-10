@@ -47,57 +47,22 @@
     {
       "confidence" : "high",
       "consolidation" : {
-        "latest_source_at" : "2026-12-10T00:00:00Z",
+        "latest_source_at" : "2026-12-10T19:29:32Z",
         "message_count" : 2,
         "reason" : "Multiple sources reported the same story.",
         "source_count" : 2
       },
-      "created_at" : "2026-12-10T00:00:00Z",
-      "id" : "2026-12-10-fdb1580ca9e0",
+      "created_at" : "2026-12-10T19:29:32Z",
+      "id" : "2026-12-10-e4e2ba93e608",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
-        {
-          "source_name" : "TLDR AI",
-          "title" : "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
-          "url" : "https:\/\/tldr.tech\/ai\/2026-12-10"
-        },
         {
           "source_name" : "The Verge AI",
-          "title" : "Google is rolling out its Gemini AI agent for work",
-          "url" : "https:\/\/www.theverge.com\/tech\/1052532\/google-gemini-ai-agent-work-minis"
-        }
-      ],
-      "summary" : "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another.",
-      "summary_method" : "source-extract",
-      "title" : "Google is rolling out its Gemini AI agent for work",
-      "topics" : [
-        "Gemini",
-        "Agents",
-        "Claude"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "consolidation" : {
-        "latest_source_at" : "2026-12-10T18:49:39Z",
-        "message_count" : 2,
-        "reason" : "Multiple sources reported the same story.",
-        "source_count" : 2
-      },
-      "created_at" : "2026-12-10T18:49:39Z",
-      "id" : "2026-12-10-097ab117020a",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Gemini in Chrome can now automatically apply saved AI skills",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/10\/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills\/"
+          "title" : "Google’s new Gemini transcription models are built right into the app",
+          "url" : "https:\/\/www.theverge.com\/news\/1053977\/google-gemini-transcribe-live-1-ai-audio-model"
         },
         {
           "source_name" : "Latent Space",
@@ -105,9 +70,9 @@
           "url" : "https:\/\/latent.space\/p\/decision-models-security\/"
         }
       ],
-      "summary" : "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "summary" : "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
       "summary_method" : "source-extract",
-      "title" : "Gemini in Chrome can now automatically apply saved AI skills",
+      "title" : "Google’s new Gemini transcription models are built right into the app",
       "topics" : [
         "Gemini"
       ]
@@ -132,6 +97,50 @@
       "title" : "Playground is expanding to more countries and languages around the world.",
       "topics" : [
         "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-10T19:48:22Z",
+      "id" : "2026-12-10-ce2935c4276d",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Ars Technica AI",
+          "title" : "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+          "url" : "https:\/\/arstechnica.com\/gadgets\/2026\/12\/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says\/"
+        }
+      ],
+      "summary" : "Amazon will “for sure” start pushing into the mobile AI gadgets space next year, Panos Panay, SVP of devices and services, told Bloomberg's Power On podcast.",
+      "summary_method" : "source-extract",
+      "title" : "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-10T18:49:39Z",
+      "id" : "2026-12-10-097ab117020a",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Gemini in Chrome can now automatically apply saved AI skills",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/10\/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills\/"
+        }
+      ],
+      "summary" : "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "summary_method" : "source-extract",
+      "title" : "Gemini in Chrome can now automatically apply saved AI skills",
+      "topics" : [
+        "Gemini"
       ]
     },
     {
@@ -245,28 +254,6 @@
       ]
     },
     {
-      "confidence" : "medium",
-      "created_at" : "2026-12-09T20:04:30Z",
-      "id" : "2026-12-10-8871bac3b8cb",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "AI’s Jevons paradox may be losing steam",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/09\/ais-jevons-paradox-may-be-losing-steam\/"
-        }
-      ],
-      "summary" : "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-      "summary_method" : "source-extract",
-      "title" : "AI’s Jevons paradox may be losing steam",
-      "topics" : [
-        "Research"
-      ]
-    },
-    {
       "confidence" : "high",
       "created_at" : "2026-12-09T18:00:00Z",
       "id" : "2026-12-10-880c9e247bca",
@@ -294,13 +281,13 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 6,
-    "summary" : "• New updates to SynthID Detector\n• As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n• Google is rolling out its Gemini AI agent for work",
+    "summary" : "• New updates to SynthID Detector\n• As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger\n• Google’s new Gemini transcription models are built right into the app",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-10",
-  "generated_at" : "2026-12-10T19:02:51Z",
+  "generated_at" : "2026-12-10T21:00:58Z",
   "processing_report" : {
-    "generated_at" : "2026-12-10T19:02:54Z",
+    "generated_at" : "2026-12-10T21:01:01Z",
     "high_card_count" : 2,
     "source_reports" : [
       {
@@ -308,14 +295,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-08T03:26:42Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-10T19:02:54Z",
+        "processed_at" : "2026-12-10T21:01:01Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-10T19:02:54Z",
+        "processed_at" : "2026-12-10T21:01:00Z",
         "state" : "processed"
       },
       {
@@ -323,15 +310,15 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
         "article_count" : 17,
         "id" : "ars-technica-ai",
-        "latest_article_at" : "2026-12-08T19:44:47Z",
+        "latest_article_at" : "2026-12-10T19:48:22Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -339,7 +326,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-10T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -347,15 +334,15 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-10T17:06:40Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:01:00Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-12-10T18:37:56Z",
+        "latest_article_at" : "2026-12-10T19:15:09Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -363,7 +350,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-10T14:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -371,7 +358,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -379,7 +366,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -387,7 +374,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -395,7 +382,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-10T15:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -403,15 +390,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-10T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-10T19:02:54Z",
-        "state" : "processed"
-      },
-      {
-        "article_count" : 20,
-        "id" : "tldr-ai",
-        "latest_article_at" : "2026-12-10T00:00:00Z",
-        "name" : "TLDR AI",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:01:00Z",
         "state" : "processed"
       },
       {
@@ -419,7 +398,7 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-10T18:49:39Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-10T19:02:51Z",
+        "processed_at" : "2026-12-10T21:00:58Z",
         "state" : "processed"
       },
       {
@@ -427,30 +406,30 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-10-27T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-10T19:02:54Z",
+        "processed_at" : "2026-12-10T21:01:01Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "algorithmic-bridge",
-        "latest_article_at" : "2026-12-08T17:19:23Z",
+        "latest_article_at" : "2026-12-10T19:41:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-10T19:02:53Z",
+        "processed_at" : "2026-12-10T21:01:01Z",
         "state" : "processed"
       },
       {
         "article_count" : 7,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-10T15:00:00Z",
+        "latest_article_at" : "2026-12-10T19:29:32Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "processed"
       },
       {
@@ -458,10 +437,18 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-10T19:02:52Z",
+        "processed_at" : "2026-12-10T21:00:59Z",
         "state" : "empty"
+      },
+      {
+        "article_count" : 0,
+        "id" : "tldr-ai",
+        "message" : "HTTP 500 from tldr.tech",
+        "name" : "TLDR AI",
+        "processed_at" : "2026-12-10T21:00:58Z",
+        "state" : "failed"
       }
     ],
-    "state" : "complete"
+    "state" : "partial"
   }
 }
