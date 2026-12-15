@@ -1,6 +1,24 @@
 {
   "cards" : [
     {
+      "confidence" : "high",
+      "date" : "2026-12-15",
+      "id" : "2026-12-15-f6281c4806cb",
+      "importance" : "medium",
+      "sources" : [
+        {
+          "source_name" : "Google AI Blog",
+          "title" : "How scientists really use AI, according to new data",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/ai\/ai-science-research-december-2026\/"
+        }
+      ],
+      "summary" : "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "title" : "How scientists really use AI, according to new data",
+      "topics" : [
+        "Research"
+      ]
+    },
+    {
       "confidence" : "medium",
       "date" : "2026-12-15",
       "id" : "2026-12-15-b3eca6c02864",
@@ -96,25 +114,45 @@
     {
       "confidence" : "high",
       "date" : "2026-12-15",
-      "id" : "2026-12-15-e797f7a49e2b",
+      "id" : "2026-12-15-d4170ab173a9",
       "importance" : "low",
       "sources" : [
         {
-          "source_name" : "TechCrunch AI",
-          "title" : "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/14\/openais-skydive-offers-high-speed-voice-controlled-computer-use\/"
+          "source_name" : "TLDR AI",
+          "title" : "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+          "url" : "https:\/\/tldr.tech\/ai\/2026-12-15"
         },
         {
-          "source_name" : "The Verge AI",
-          "title" : "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1055846\/openai-skydive-chatgpt-computer-use"
+          "source_name" : "TechCrunch AI",
+          "title" : "Google’s new Gemini agent takes on Muse and Instinct",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/14\/googles-new-gemini-agent-takes-on-muse-and-instinct\/"
         }
       ],
-      "summary" : "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "title" : "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary" : "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "title" : "Google’s new Gemini agent takes on Muse and Instinct",
       "topics" : [
-        "ChatGPT",
-        "GPT"
+        "Agents",
+        "Gemini",
+        "DeepSeek"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "date" : "2026-12-15",
+      "id" : "2026-12-15-7d66dcbabff9",
+      "importance" : "low",
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "AI use is accelerating. So is the gap between companies.",
+          "url" : "https:\/\/openai.com\/index\/enterprise-ai-in-2027"
+        }
+      ],
+      "summary" : "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+      "title" : "AI use is accelerating. So is the gap between companies.",
+      "topics" : [
+        "Agents",
+        "Enterprise"
       ]
     },
     {
@@ -185,43 +223,6 @@
       ],
       "summary" : "But in an interview on the OMR Podcast , Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies. Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI.",
       "title" : "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-15",
-      "id" : "2026-12-15-96462bb4381c",
-      "importance" : "low",
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Gemini AI is getting a Muse-like agentic makeover",
-          "url" : "https:\/\/www.theverge.com\/tech\/1055733\/google-gemini-ai-agent"
-        }
-      ],
-      "summary" : "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.",
-      "title" : "Gemini AI is getting a Muse-like agentic makeover",
-      "topics" : [
-        "Gemini",
-        "Agents"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "date" : "2026-12-15",
-      "id" : "2026-12-15-5335f93cd5a0",
-      "importance" : "low",
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-          "url" : "https:\/\/www.theverge.com\/tech\/1055677\/meta-project-vellum-book-scanning"
-        }
-      ],
-      "summary" : "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports.",
-      "title" : "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
       "topics" : [
         "AI"
       ]
