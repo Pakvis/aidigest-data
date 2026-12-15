@@ -1,28 +1,6 @@
 {
   "cards" : [
     {
-      "confidence" : "high",
-      "created_at" : "2026-12-14T12:00:00Z",
-      "id" : "2026-12-15-94e977eae117",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "Preserving human understanding in the age of superintelligence",
-          "url" : "https:\/\/openai.com\/index\/preserving-human-understanding"
-        }
-      ],
-      "summary" : "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "summary_method" : "source-extract",
-      "title" : "Preserving human understanding in the age of superintelligence",
-      "topics" : [
-        "Research"
-      ]
-    },
-    {
       "confidence" : "medium",
       "created_at" : "2026-12-14T18:32:19Z",
       "id" : "2026-12-15-b3eca6c02864",
@@ -42,6 +20,28 @@
       "title" : "Apple’s iOS 27.3 update expands Siri AI",
       "topics" : [
         "AI"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-14T12:00:00Z",
+      "id" : "2026-12-15-94e977eae117",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "Preserving human understanding in the age of superintelligence",
+          "url" : "https:\/\/openai.com\/index\/preserving-human-understanding"
+        }
+      ],
+      "summary" : "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summary_method" : "source-extract",
+      "title" : "Preserving human understanding in the age of superintelligence",
+      "topics" : [
+        "Research"
       ]
     },
     {
@@ -115,6 +115,40 @@
     },
     {
       "confidence" : "high",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-14T19:38:11Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-14T19:38:11Z",
+      "id" : "2026-12-15-e797f7a49e2b",
+      "importance" : "low",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/14\/openais-skydive-offers-high-speed-voice-controlled-computer-use\/"
+        },
+        {
+          "source_name" : "The Verge AI",
+          "title" : "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1055846\/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "summary" : "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "topics" : [
+        "ChatGPT",
+        "GPT"
+      ]
+    },
+    {
+      "confidence" : "high",
       "created_at" : "2026-12-14T20:00:00Z",
       "id" : "2026-12-15-70615bb58f30",
       "importance" : "low",
@@ -155,6 +189,28 @@
       "title" : "Meet Skydive",
       "topics" : [
         "ChatGPT"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-15T12:00:00Z",
+      "id" : "2026-12-15-8ae0c4aebdc8",
+      "importance" : "low",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "In 2026, AI entertainment was still too sloppy for its own good",
+          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1049455\/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
+        }
+      ],
+      "summary" : "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology.",
+      "summary_method" : "source-extract",
+      "title" : "In 2026, AI entertainment was still too sloppy for its own good",
+      "topics" : [
+        "AI"
       ]
     },
     {
@@ -223,78 +279,34 @@
       "topics" : [
         "AI"
       ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-15T00:46:47Z",
-      "id" : "2026-12-15-d99247e8c051",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/14\/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out\/"
-        }
-      ],
-      "summary" : "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "summary_method" : "source-extract",
-      "title" : "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-14T20:41:52Z",
-      "id" : "2026-12-15-c665b74c05fe",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Perplexity raises at $35B valuation with participation from Nvidia",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/14\/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia\/"
-        }
-      ],
-      "summary" : "Perplexity's pivot to enterprise AI is working.",
-      "summary_method" : "source-extract",
-      "title" : "Perplexity raises at $35B valuation with participation from Nvidia",
-      "topics" : [
-        "Enterprise"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 3,
-    "summary" : "• Preserving human understanding in the age of superintelligence\n• Apple’s iOS 27.3 update expands Siri AI\n• Claude users’ biggest request is AI safety",
+    "summary" : "• Apple’s iOS 27.3 update expands Siri AI\n• Preserving human understanding in the age of superintelligence\n• Claude users’ biggest request is AI safety",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-15",
-  "generated_at" : "2026-12-15T11:04:38Z",
+  "generated_at" : "2026-12-15T13:01:03Z",
   "processing_report" : {
-    "generated_at" : "2026-12-15T11:04:41Z",
+    "generated_at" : "2026-12-15T13:01:09Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
-        "article_count" : 10,
+        "article_count" : 6,
         "id" : "ai-breakfast",
-        "latest_article_at" : "2026-12-14T19:44:25Z",
+        "latest_article_at" : "2026-12-08T03:26:42Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-15T11:04:41Z",
+        "processed_at" : "2026-12-15T13:01:09Z",
         "state" : "processed"
       },
       {
-        "article_count" : 12,
+        "article_count" : 3,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-15T11:04:40Z",
+        "processed_at" : "2026-12-15T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -302,7 +314,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -310,7 +322,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-11T21:44:27Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -318,7 +330,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-10T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:03Z",
         "state" : "processed"
       },
       {
@@ -326,7 +338,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-11T14:59:34Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -334,7 +346,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-14T21:49:44Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -342,7 +354,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-15T07:03:53Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -350,7 +362,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -358,7 +370,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -366,15 +378,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-14T20:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-15T11:04:38Z",
-        "state" : "processed"
-      },
-      {
-        "article_count" : 6,
-        "id" : "superhuman-ai",
-        "latest_article_at" : "2026-12-14T12:02:57Z",
-        "name" : "Superhuman AI",
-        "processed_at" : "2026-12-15T11:04:40Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
@@ -382,23 +386,23 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-14T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:03Z",
         "state" : "processed"
       },
       {
-        "article_count" : 16,
+        "article_count" : 17,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-15T00:46:47Z",
+        "latest_article_at" : "2026-12-15T12:41:58Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:03Z",
         "state" : "processed"
       },
       {
-        "article_count" : 12,
+        "article_count" : 4,
         "id" : "the-ai-report",
-        "latest_article_at" : "2026-10-27T11:01:00Z",
+        "latest_article_at" : "2026-10-19T11:01:00Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-15T11:04:41Z",
+        "processed_at" : "2026-12-15T13:01:08Z",
         "state" : "processed"
       },
       {
@@ -406,22 +410,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-10T19:41:52Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
         "state" : "processed"
       },
       {
-        "article_count" : 4,
+        "article_count" : 1,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-15T11:04:40Z",
+        "processed_at" : "2026-12-15T13:01:08Z",
         "state" : "processed"
       },
       {
-        "article_count" : 8,
+        "article_count" : 7,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-14T19:00:00Z",
+        "latest_article_at" : "2026-12-15T12:00:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-15T11:04:38Z",
+        "processed_at" : "2026-12-15T13:01:03Z",
         "state" : "processed"
       },
       {
@@ -429,7 +433,15 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:04Z",
+        "state" : "empty"
+      },
+      {
+        "article_count" : 0,
+        "id" : "superhuman-ai",
+        "message" : "Source returned no usable AI articles.",
+        "name" : "Superhuman AI",
+        "processed_at" : "2026-12-15T13:01:07Z",
         "state" : "empty"
       },
       {
@@ -437,7 +449,7 @@
         "id" : "microsoft-ai-blog",
         "message" : "too many HTTP redirects",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-15T11:04:39Z",
+        "processed_at" : "2026-12-15T13:01:05Z",
         "state" : "failed"
       }
     ],
