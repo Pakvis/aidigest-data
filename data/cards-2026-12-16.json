@@ -35,6 +35,61 @@
       ]
     },
     {
+      "confidence" : "high",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-16T15:45:27Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-16T15:45:27Z",
+      "id" : "2026-12-16-9848f65f0920",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Verge AI",
+          "title" : "Photoshop and Lightroom will let you disable generative AI",
+          "url" : "https:\/\/www.theverge.com\/tech\/1057449\/adobe-photoshop-lightroom-disable-generative-ai"
+        },
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai\/"
+        }
+      ],
+      "summary" : "The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).",
+      "summary_method" : "source-extract",
+      "title" : "Photoshop and Lightroom will let you disable generative AI",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-16T00:00:00Z",
+      "id" : "2026-12-16-2ed28e77b0a7",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "How Brex is testing Daybreak to speed up security reviews",
+          "url" : "https:\/\/openai.com\/business\/customer-stories\/brex-daybreak-security-reviews"
+        }
+      ],
+      "summary" : "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "summary_method" : "source-extract",
+      "title" : "How Brex is testing Daybreak to speed up security reviews",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-12-16T13:13:06Z",
       "id" : "2026-12-16-09e1449bab2b",
@@ -77,6 +132,28 @@
       "title" : "The New York Times reaches AI licensing deal with Google",
       "topics" : [
         "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-16T15:54:58Z",
+      "id" : "2026-12-16-4397e311653f",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Ramp’s valuation nearly doubles in six months with $3B raise",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise\/"
+        }
+      ],
+      "summary" : "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "summary_method" : "source-extract",
+      "title" : "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "topics" : [
+        "Tooling"
       ]
     },
     {
@@ -193,102 +270,41 @@
     {
       "confidence" : "high",
       "consolidation" : {
-        "latest_source_at" : "2026-12-16T13:00:00Z",
-        "message_count" : 2,
+        "latest_source_at" : "2026-12-16T16:00:35Z",
+        "message_count" : 3,
         "reason" : "Multiple sources reported the same story.",
-        "source_count" : 2
+        "source_count" : 3
       },
-      "created_at" : "2026-12-16T13:00:00Z",
-      "id" : "2026-12-16-4f7494b24a85",
+      "created_at" : "2026-12-16T16:00:35Z",
+      "id" : "2026-12-16-09b11c620194",
       "importance" : "low",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "The Verge AI",
-          "title" : "ChatGPT’s Skydive is a wild vision of the AI computer future",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1056919\/chatgpt-skydive-voice-control-hands-on"
+          "source_name" : "Google DeepMind",
+          "title" : "Advancing frontier cyber defense with Gemini Titanium",
+          "url" : "https:\/\/deepmind.google\/blog\/advancing-frontier-cyber-defense-with-gemini-titanium\/"
         },
         {
-          "source_name" : "The Algorithmic Bridge",
-          "title" : "Why Making ChatGPT 1,000x Smarter Won’t Solve OpenAI’s Problems",
-          "url" : "https:\/\/www.thealgorithmicbridge.com\/p\/why-making-chatgpt-1000x-smarter"
+          "source_name" : "Google AI Blog",
+          "title" : "Advancing frontier cyber defense with Gemini Titanium",
+          "url" : "https:\/\/blog.google\/innovation-and-ai\/models-and-research\/gemini-models\/gemini-titanium-frontier-cyber-defense\/"
+        },
+        {
+          "source_name" : "TLDR AI",
+          "title" : "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+          "url" : "https:\/\/tldr.tech\/ai\/2026-12-15"
         }
       ],
-      "summary" : "But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.",
+      "summary" : "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "summary_method" : "source-extract",
-      "title" : "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "title" : "Advancing frontier cyber defense with Gemini Titanium",
       "topics" : [
-        "ChatGPT",
         "Gemini",
-        "GPT"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-16T00:00:00Z",
-      "id" : "2026-12-16-c146351ab19c",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How Deutsche Telekom turns conversation into connection",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/deutsche-telekom-iaw"
-        }
-      ],
-      "summary" : "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "summary_method" : "source-extract",
-      "title" : "How Deutsche Telekom turns conversation into connection",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-15T18:00:00Z",
-      "id" : "2026-12-16-63798843838a",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "Dynamic Weird Machine Programming",
-          "url" : "https:\/\/openai.com\/index\/dynamic-weird-machine-programming"
-        }
-      ],
-      "summary" : "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP\/2 vulnerability.",
-      "summary_method" : "source-extract",
-      "title" : "Dynamic Weird Machine Programming",
-      "topics" : [
-        "GPT"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-15T18:00:00Z",
-      "id" : "2026-12-16-cee8b15b801b",
-      "importance" : "low",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "The judgement bubble",
-          "url" : "https:\/\/openai.com\/index\/the-judgement-bubble"
-        }
-      ],
-      "summary" : "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "summary_method" : "source-extract",
-      "title" : "The judgement bubble",
-      "topics" : [
-        "AI"
+        "Agents",
+        "DeepSeek"
       ]
     }
   ],
@@ -296,28 +312,28 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 7,
-    "summary" : "• How Gemini 4 is helping scientists accelerate their research\n• States sue AI giants to halt ‘ultrahazardous’ AI development\n• The New York Times reaches AI licensing deal with Google",
+    "summary" : "• How Gemini 4 is helping scientists accelerate their research\n• Photoshop and Lightroom will let you disable generative AI\n• How Brex is testing Daybreak to speed up security reviews",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-16",
-  "generated_at" : "2026-12-16T15:01:42Z",
+  "generated_at" : "2026-12-16T17:03:33Z",
   "processing_report" : {
-    "generated_at" : "2026-12-16T15:01:46Z",
+    "generated_at" : "2026-12-16T17:03:37Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
         "article_count" : 10,
         "id" : "ai-breakfast",
-        "latest_article_at" : "2026-12-14T19:44:25Z",
+        "latest_article_at" : "2026-12-16T16:45:08Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-16T15:01:46Z",
+        "processed_at" : "2026-12-16T17:03:37Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-16T15:01:46Z",
+        "processed_at" : "2026-12-16T17:03:37Z",
         "state" : "processed"
       },
       {
@@ -325,7 +341,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:36Z",
         "state" : "processed"
       },
       {
@@ -333,31 +349,31 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-16T12:15:53Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-16T15:01:44Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "google-ai-blog",
-        "latest_article_at" : "2026-12-15T18:00:00Z",
+        "latest_article_at" : "2026-12-16T16:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "deepmind-blog",
-        "latest_article_at" : "2026-12-15T18:01:30Z",
+        "latest_article_at" : "2026-12-16T16:00:35Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-12-15T18:00:53Z",
+        "latest_article_at" : "2026-12-16T12:20:44Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:35Z",
         "state" : "processed"
       },
       {
@@ -365,7 +381,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-16T05:10:37Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:35Z",
         "state" : "processed"
       },
       {
@@ -373,7 +389,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:35Z",
         "state" : "processed"
       },
       {
@@ -381,7 +397,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
@@ -389,7 +405,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-16T00:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:35Z",
         "state" : "processed"
       },
       {
@@ -397,7 +413,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-16T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-16T15:01:45Z",
+        "processed_at" : "2026-12-16T17:03:36Z",
         "state" : "processed"
       },
       {
@@ -405,15 +421,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-16T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 17,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-16T14:00:00Z",
+        "latest_article_at" : "2026-12-16T15:54:58Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
@@ -421,7 +437,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-16T03:30:16Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-16T15:01:46Z",
+        "processed_at" : "2026-12-16T17:03:37Z",
         "state" : "processed"
       },
       {
@@ -429,22 +445,22 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-15T17:47:02Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 5,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-16T15:01:45Z",
+        "processed_at" : "2026-12-16T17:03:36Z",
         "state" : "processed"
       },
       {
         "article_count" : 9,
         "id" : "the-verge-ai",
-        "latest_article_at" : "2026-12-16T13:13:06Z",
+        "latest_article_at" : "2026-12-16T16:33:19Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "processed"
       },
       {
@@ -452,7 +468,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-16T15:01:43Z",
+        "processed_at" : "2026-12-16T17:03:34Z",
         "state" : "empty"
       },
       {
@@ -460,7 +476,7 @@
         "id" : "microsoft-ai-blog",
         "message" : "too many HTTP redirects",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-16T15:01:45Z",
+        "processed_at" : "2026-12-16T17:03:36Z",
         "state" : "failed"
       }
     ],
