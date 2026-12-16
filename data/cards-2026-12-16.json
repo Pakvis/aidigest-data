@@ -36,29 +36,6 @@
     },
     {
       "confidence" : "high",
-      "created_at" : "2026-12-15T08:00:00Z",
-      "id" : "2026-12-16-8e2498c1ae13",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How Meesho lets AI clear low-risk pull requests",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/meesho-code-review-codex"
-        }
-      ],
-      "summary" : "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "summary_method" : "source-extract",
-      "title" : "How Meesho lets AI clear low-risk pull requests",
-      "topics" : [
-        "Coding",
-        "GPT"
-      ]
-    },
-    {
-      "confidence" : "high",
       "created_at" : "2026-12-15T15:00:00Z",
       "id" : "2026-12-16-8831771b6da6",
       "importance" : "medium",
@@ -165,6 +142,29 @@
       "title" : "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "topics" : [
         "Agents"
+      ]
+    },
+    {
+      "confidence" : "high",
+      "created_at" : "2026-12-15T08:00:00Z",
+      "id" : "2026-12-16-8e2498c1ae13",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "OpenAI News",
+          "title" : "How Meesho lets AI clear low-risk pull requests",
+          "url" : "https:\/\/openai.com\/business\/customer-stories\/meesho-code-review-codex"
+        }
+      ],
+      "summary" : "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summary_method" : "source-extract",
+      "title" : "How Meesho lets AI clear low-risk pull requests",
+      "topics" : [
+        "Coding",
+        "GPT"
       ]
     },
     {
@@ -284,13 +284,13 @@
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 6,
-    "summary" : "• How Gemini 4 is helping scientists accelerate their research\n• How Meesho lets AI clear low-risk pull requests\n• How scientists really use AI, according to new data",
+    "summary" : "• How Gemini 4 is helping scientists accelerate their research\n• How scientists really use AI, according to new data\n• The New York Times reaches AI licensing deal with Google",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-16",
-  "generated_at" : "2026-12-16T07:03:55Z",
+  "generated_at" : "2026-12-16T09:00:42Z",
   "processing_report" : {
-    "generated_at" : "2026-12-16T07:03:59Z",
+    "generated_at" : "2026-12-16T09:00:45Z",
     "high_card_count" : 0,
     "source_reports" : [
       {
@@ -298,14 +298,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-14T19:44:25Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:45Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:44Z",
         "state" : "processed"
       },
       {
@@ -313,7 +313,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-16T07:03:57Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -321,7 +321,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-15T13:30:27Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-16T07:03:57Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -329,7 +329,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-15T18:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-16T07:03:55Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
@@ -337,7 +337,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-15T18:01:30Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -345,7 +345,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-15T18:00:53Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -353,7 +353,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-16T05:10:37Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-16T07:03:57Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -361,7 +361,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -369,7 +369,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
@@ -377,7 +377,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-15T18:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "processed"
       },
       {
@@ -385,7 +385,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-15T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:45Z",
         "state" : "processed"
       },
       {
@@ -393,7 +393,7 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-15T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
@@ -401,7 +401,7 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-15T23:48:41Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-16T07:03:55Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
@@ -409,7 +409,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-16T03:30:16Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-16T07:03:59Z",
+        "processed_at" : "2026-12-16T09:00:45Z",
         "state" : "processed"
       },
       {
@@ -417,14 +417,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-15T17:47:02Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-16T07:03:55Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
         "article_count" : 4,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:44Z",
         "state" : "processed"
       },
       {
@@ -432,7 +432,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-15T21:45:14Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-16T07:03:56Z",
+        "processed_at" : "2026-12-16T09:00:42Z",
         "state" : "processed"
       },
       {
@@ -440,7 +440,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:43Z",
         "state" : "empty"
       },
       {
@@ -448,7 +448,7 @@
         "id" : "microsoft-ai-blog",
         "message" : "too many HTTP redirects",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-16T07:03:58Z",
+        "processed_at" : "2026-12-16T09:00:44Z",
         "state" : "failed"
       }
     ],
