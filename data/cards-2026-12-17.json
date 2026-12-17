@@ -115,6 +115,28 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-17T19:18:22Z",
+      "id" : "2026-12-17-eedad425e501",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Ars Technica AI",
+          "title" : "LG announces \"AI sidekick\" software for its 2027 monitors",
+          "url" : "https:\/\/arstechnica.com\/gadgets\/2026\/12\/lg-announces-ai-sidekick-software-for-its-2027-monitors\/"
+        }
+      ],
+      "summary" : "New LG software aims to make it easier for people to view a chatbot alongside other content, like a spreadsheet or game.",
+      "summary_method" : "source-extract",
+      "title" : "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-17T12:00:05Z",
       "id" : "2026-12-17-7903f9591a4d",
       "importance" : "medium",
@@ -133,6 +155,50 @@
       "title" : "Open models had a moment this year: Here's what you need to know about them.",
       "topics" : [
         "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-17T20:52:29Z",
+      "id" : "2026-12-17-6ba7182e6357",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang\/"
+        }
+      ],
+      "summary" : "You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary_method" : "source-extract",
+      "title" : "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-17T19:55:41Z",
+      "id" : "2026-12-17-5b493891e39f",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china\/"
+        }
+      ],
+      "summary" : "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary_method" : "source-extract",
+      "title" : "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "topics" : [
+        "Compute"
       ]
     },
     {
@@ -223,87 +289,19 @@
         "Anthropic",
         "Safety"
       ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-16T20:48:54Z",
-      "id" : "2026-12-17-fe00e7bb4bbb",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "State AGs say they don’t need new laws to rein in frontier AI",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai\/"
-        }
-      ],
-      "summary" : "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "summary_method" : "source-extract",
-      "title" : "State AGs say they don’t need new laws to rein in frontier AI",
-      "topics" : [
-        "Safety"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-17T02:22:56Z",
-      "id" : "2026-12-17-39c6a26b4b91",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "Latent Space",
-          "title" : "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-          "url" : "https:\/\/latent.space\/p\/dyno\/"
-        }
-      ],
-      "summary" : "Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question.",
-      "summary_method" : "source-extract",
-      "title" : "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "topics" : [
-        "Compute",
-        "Agents",
-        "Anthropic"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-16T00:00:00Z",
-      "id" : "2026-12-17-279421849ef7",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "OpenAI News",
-          "title" : "How Brex is testing Daybreak to speed up security reviews",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/brex-daybreak-security-reviews"
-        }
-      ],
-      "summary" : "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "summary_method" : "source-extract",
-      "title" : "How Brex is testing Daybreak to speed up security reviews",
-      "topics" : [
-        "AI"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 7,
+    "source_count" : 6,
     "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Cyera, a cybersecurity startup focused on agent safety, raises $1B\n• Google launches Titanium, its first dedicated frontier cyber model",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-17",
-  "generated_at" : "2026-12-17T19:03:58Z",
+  "generated_at" : "2026-12-17T21:01:38Z",
   "processing_report" : {
-    "generated_at" : "2026-12-17T19:04:02Z",
+    "generated_at" : "2026-12-17T21:01:41Z",
     "high_card_count" : 2,
     "source_reports" : [
       {
@@ -311,14 +309,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-16T16:45:08Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-17T19:04:02Z",
+        "processed_at" : "2026-12-17T21:01:41Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-17T19:04:01Z",
+        "processed_at" : "2026-12-17T21:01:40Z",
         "state" : "processed"
       },
       {
@@ -326,15 +324,15 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
-        "article_count" : 18,
+        "article_count" : 19,
         "id" : "ars-technica-ai",
-        "latest_article_at" : "2026-12-17T12:00:05Z",
+        "latest_article_at" : "2026-12-17T19:18:22Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -342,7 +340,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -350,15 +348,15 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-16T20:03:38Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-12-17T17:52:43Z",
+        "latest_article_at" : "2026-12-17T19:24:18Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -366,7 +364,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-17T15:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -374,7 +372,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -382,7 +380,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-17T12:00:06Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -390,7 +388,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -398,7 +396,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
@@ -406,7 +404,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-17T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-17T19:04:00Z",
+        "processed_at" : "2026-12-17T21:01:41Z",
         "state" : "processed"
       },
       {
@@ -414,15 +412,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-17T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-17T19:03:58Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
         "article_count" : 14,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-17T18:29:37Z",
+        "latest_article_at" : "2026-12-17T20:52:29Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-17T19:03:58Z",
+        "processed_at" : "2026-12-17T21:01:38Z",
         "state" : "processed"
       },
       {
@@ -430,7 +428,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-17T06:04:30Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-17T19:04:01Z",
+        "processed_at" : "2026-12-17T21:01:41Z",
         "state" : "processed"
       },
       {
@@ -438,14 +436,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-15T17:47:02Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-17T19:04:01Z",
+        "processed_at" : "2026-12-17T21:01:40Z",
         "state" : "processed"
       },
       {
@@ -453,7 +451,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-17T18:53:08Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:38Z",
         "state" : "processed"
       },
       {
@@ -461,7 +459,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-17T19:03:59Z",
+        "processed_at" : "2026-12-17T21:01:39Z",
         "state" : "empty"
       }
     ],
