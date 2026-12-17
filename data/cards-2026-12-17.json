@@ -92,6 +92,39 @@
       ]
     },
     {
+      "confidence" : "high",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-16T22:01:11Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-16T22:01:11Z",
+      "id" : "2026-12-17-cd1f88ed05fc",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Neuron Daily",
+          "title" : "Google's cyber AI found 100+ zero-days in 48 hours",
+          "url" : "https:\/\/www.theneurondaily.com\/p\/google-s-cyber-ai-found-100-zero-days-in-48-hours"
+        },
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Google launches Titanium, its first dedicated frontier cyber model",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/google-launches-titanium-its-first-dedicated-frontier-cyber-model\/"
+        }
+      ],
+      "summary" : "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary_method" : "source-extract",
+      "title" : "Google launches Titanium, its first dedicated frontier cyber model",
+      "topics" : [
+        "Gemini"
+      ]
+    },
+    {
       "confidence" : "medium",
       "created_at" : "2026-12-16T18:30:00Z",
       "id" : "2026-12-17-b5bd1e9ac633",
@@ -157,28 +190,6 @@
       "topics" : [
         "Anthropic",
         "Safety"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-16T22:01:11Z",
-      "id" : "2026-12-17-cd1f88ed05fc",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Google launches Titanium, its first dedicated frontier cyber model",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/google-launches-titanium-its-first-dedicated-frontier-cyber-model\/"
-        }
-      ],
-      "summary" : "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "summary_method" : "source-extract",
-      "title" : "Google launches Titanium, its first dedicated frontier cyber model",
-      "topics" : [
-        "AI"
       ]
     },
     {
@@ -309,29 +320,29 @@
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 7,
+    "source_count" : 8,
     "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Cyera, a cybersecurity startup focused on agent safety, raises $1B\n• Photoshop and Lightroom will let you disable generative AI",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-17",
-  "generated_at" : "2026-12-17T09:00:43Z",
+  "generated_at" : "2026-12-17T11:03:33Z",
   "processing_report" : {
-    "generated_at" : "2026-12-17T09:00:47Z",
+    "generated_at" : "2026-12-17T11:03:37Z",
     "high_card_count" : 2,
     "source_reports" : [
       {
-        "article_count" : 10,
+        "article_count" : 9,
         "id" : "ai-breakfast",
-        "latest_article_at" : "2026-12-16T16:45:08Z",
+        "latest_article_at" : "2026-12-14T19:44:25Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-17T09:00:47Z",
+        "processed_at" : "2026-12-17T11:03:37Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-17T09:00:46Z",
+        "processed_at" : "2026-12-17T11:03:36Z",
         "state" : "processed"
       },
       {
@@ -339,7 +350,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-17T09:00:45Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -347,7 +358,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-16T17:49:10Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -355,7 +366,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-16T16:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -363,7 +374,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-16T20:03:38Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -371,7 +382,7 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-16T12:20:44Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -379,7 +390,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-17T08:45:17Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-17T09:00:45Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -387,7 +398,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -395,7 +406,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-17T09:00:45Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -403,15 +414,15 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "openai-news",
-        "latest_article_at" : "2026-12-16T00:00:00Z",
+        "latest_article_at" : "2026-12-17T00:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-17T09:00:45Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -419,7 +430,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-16T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-17T09:00:46Z",
+        "processed_at" : "2026-12-17T11:03:36Z",
         "state" : "processed"
       },
       {
@@ -427,7 +438,7 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-16T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
@@ -435,7 +446,7 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-17T04:53:24Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:33Z",
         "state" : "processed"
       },
       {
@@ -443,7 +454,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-17T06:04:30Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-17T09:00:47Z",
+        "processed_at" : "2026-12-17T11:03:37Z",
         "state" : "processed"
       },
       {
@@ -451,14 +462,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-15T17:47:02Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "processed"
       },
       {
-        "article_count" : 5,
+        "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-17T09:00:46Z",
+        "processed_at" : "2026-12-17T11:03:36Z",
         "state" : "processed"
       },
       {
@@ -466,7 +477,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-16T18:30:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:33Z",
         "state" : "processed"
       },
       {
@@ -474,7 +485,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-17T09:00:44Z",
+        "processed_at" : "2026-12-17T11:03:34Z",
         "state" : "empty"
       }
     ],
