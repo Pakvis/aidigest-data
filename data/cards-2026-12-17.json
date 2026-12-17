@@ -61,39 +61,6 @@
     {
       "confidence" : "high",
       "consolidation" : {
-        "latest_source_at" : "2026-12-16T15:45:27Z",
-        "message_count" : 2,
-        "reason" : "Multiple sources reported the same story.",
-        "source_count" : 2
-      },
-      "created_at" : "2026-12-16T15:45:27Z",
-      "id" : "2026-12-17-18bf6a8e999a",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "Photoshop and Lightroom will let you disable generative AI",
-          "url" : "https:\/\/www.theverge.com\/tech\/1057449\/adobe-photoshop-lightroom-disable-generative-ai"
-        },
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Adobe will let Photoshop and Lightroom users turn off generative AI",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai\/"
-        }
-      ],
-      "summary" : "The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).",
-      "summary_method" : "source-extract",
-      "title" : "Photoshop and Lightroom will let you disable generative AI",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "high",
-      "consolidation" : {
         "latest_source_at" : "2026-12-16T22:01:11Z",
         "message_count" : 2,
         "reason" : "Multiple sources reported the same story.",
@@ -170,6 +137,50 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-17T17:00:00Z",
+      "id" : "2026-12-17-87d3c1b2d12c",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation\/"
+        }
+      ],
+      "summary" : "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "summary_method" : "source-extract",
+      "title" : "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "topics" : [
+        "Agents"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-17T15:21:16Z",
+      "id" : "2026-12-17-d25e109f6bf0",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing\/"
+        }
+      ],
+      "summary" : "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "summary_method" : "source-extract",
+      "title" : "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "topics" : [
+        "Safety"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-17T00:21:58Z",
       "id" : "2026-12-17-432e4c299bde",
       "importance" : "medium",
@@ -211,28 +222,6 @@
       "title" : "State AGs say they don’t need new laws to rein in frontier AI",
       "topics" : [
         "Safety"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-16T15:54:58Z",
-      "id" : "2026-12-17-11d3fe94e8d6",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise\/"
-        }
-      ],
-      "summary" : "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "summary_method" : "source-extract",
-      "title" : "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "topics" : [
-        "Tooling"
       ]
     },
     {
@@ -295,22 +284,33 @@
     },
     {
       "confidence" : "high",
-      "created_at" : "2026-12-16T00:00:00Z",
-      "id" : "2026-12-17-279421849ef7",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-16T15:45:27Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-16T15:45:27Z",
+      "id" : "2026-12-17-18bf6a8e999a",
       "importance" : "medium",
       "key_insights" : [
 
       ],
       "sources" : [
         {
-          "source_name" : "OpenAI News",
-          "title" : "How Brex is testing Daybreak to speed up security reviews",
-          "url" : "https:\/\/openai.com\/business\/customer-stories\/brex-daybreak-security-reviews"
+          "source_name" : "The Verge AI",
+          "title" : "Photoshop and Lightroom will let you disable generative AI",
+          "url" : "https:\/\/www.theverge.com\/tech\/1057449\/adobe-photoshop-lightroom-disable-generative-ai"
+        },
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/16\/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai\/"
         }
       ],
-      "summary" : "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "summary" : "The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency around how the technology is used in their work. The setting can be found as an \"Enable generative AI features\" toggle under the Generative AI menu in Settings, which is available now for the latest versions of Photoshop (desktop and web) and Lightroom (desktop, Classic and web).",
       "summary_method" : "source-extract",
-      "title" : "How Brex is testing Daybreak to speed up security reviews",
+      "title" : "Photoshop and Lightroom will let you disable generative AI",
       "topics" : [
         "AI"
       ]
@@ -319,14 +319,14 @@
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 9,
-    "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Cyera, a cybersecurity startup focused on agent safety, raises $1B\n• Photoshop and Lightroom will let you disable generative AI",
+    "source_count" : 8,
+    "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Cyera, a cybersecurity startup focused on agent safety, raises $1B\n• Google launches Titanium, its first dedicated frontier cyber model",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-17",
-  "generated_at" : "2026-12-17T15:03:00Z",
+  "generated_at" : "2026-12-17T17:01:21Z",
   "processing_report" : {
-    "generated_at" : "2026-12-17T15:03:03Z",
+    "generated_at" : "2026-12-17T17:01:25Z",
     "high_card_count" : 2,
     "source_reports" : [
       {
@@ -334,14 +334,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-16T16:45:08Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-17T15:03:03Z",
+        "processed_at" : "2026-12-17T17:01:25Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-17T15:03:03Z",
+        "processed_at" : "2026-12-17T17:01:24Z",
         "state" : "processed"
       },
       {
@@ -349,7 +349,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -357,7 +357,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-17T12:00:05Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -365,7 +365,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-17T14:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -373,15 +373,15 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-16T20:03:38Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
         "article_count" : 80,
         "id" : "huggingface-blog",
-        "latest_article_at" : "2026-12-16T12:20:44Z",
+        "latest_article_at" : "2026-12-17T00:00:00Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -389,7 +389,7 @@
         "id" : "latent-space",
         "latest_article_at" : "2026-12-17T15:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -397,7 +397,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -405,7 +405,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-03T12:00:09Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -413,7 +413,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -421,7 +421,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-17T00:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -429,7 +429,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-17T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-17T15:03:02Z",
+        "processed_at" : "2026-12-17T17:01:23Z",
         "state" : "processed"
       },
       {
@@ -437,15 +437,15 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-17T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
         "article_count" : 15,
         "id" : "techcrunch-ai",
-        "latest_article_at" : "2026-12-17T04:53:24Z",
+        "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -453,7 +453,7 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-17T06:04:30Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-17T15:03:02Z",
+        "processed_at" : "2026-12-17T17:01:25Z",
         "state" : "processed"
       },
       {
@@ -461,14 +461,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-15T17:47:02Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-17T15:03:03Z",
+        "processed_at" : "2026-12-17T17:01:24Z",
         "state" : "processed"
       },
       {
@@ -476,7 +476,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-17T15:00:00Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-17T15:03:00Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "processed"
       },
       {
@@ -484,7 +484,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-17T15:03:01Z",
+        "processed_at" : "2026-12-17T17:01:22Z",
         "state" : "empty"
       }
     ],
