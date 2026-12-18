@@ -136,6 +136,28 @@
     },
     {
       "confidence" : "medium",
+      "created_at" : "2026-12-18T16:00:00Z",
+      "id" : "2026-12-18-c18428790601",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "OpenAI adds live video chat to ChatGPT",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/18\/openai-adds-live-video-chat-to-chatgpt\/"
+        }
+      ],
+      "summary" : "OpenAI adds live video chat to ChatGPT. This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "summary_method" : "source-extract",
+      "title" : "OpenAI adds live video chat to ChatGPT",
+      "topics" : [
+        "ChatGPT"
+      ]
+    },
+    {
+      "confidence" : "medium",
       "created_at" : "2026-12-18T01:32:25Z",
       "id" : "2026-12-18-8346e43fbbe6",
       "importance" : "medium",
@@ -149,7 +171,7 @@
           "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it\/"
         }
       ],
-      "summary" : "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary" : "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "summary_method" : "source-extract",
       "title" : "Thinking Machines launches its real-time AI model in limited preview",
       "topics" : [
@@ -198,6 +220,28 @@
       "title" : "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "topics" : [
         "Compute"
+      ]
+    },
+    {
+      "confidence" : "medium",
+      "created_at" : "2026-12-18T17:59:00Z",
+      "id" : "2026-12-18-14ba3578b74a",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "Latent Space",
+          "title" : "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "url" : "https:\/\/latent.space\/p\/databricks-unity-ontology\/"
+        }
+      ],
+      "summary" : "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology. This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie , the company’s “always-on, autonomous agent for enterprise work.” Databricks also announced $4 billion in strategic funding at a $236B valuation .",
+      "summary_method" : "source-extract",
+      "title" : "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "topics" : [
+        "AI"
       ]
     },
     {
@@ -254,78 +298,34 @@
       "topics" : [
         "Gemini"
       ]
-    },
-    {
-      "confidence" : "high",
-      "created_at" : "2026-12-17T17:00:00Z",
-      "id" : "2026-12-18-080ced9b6070",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "Google AI Blog",
-          "title" : "Introducing EmbeddingGemma for Biomedicine",
-          "url" : "https:\/\/blog.google\/innovation-and-ai\/technology\/health\/embeddinggemma-biomed\/"
-        }
-      ],
-      "summary" : "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "summary_method" : "source-extract",
-      "title" : "Introducing EmbeddingGemma for Biomedicine",
-      "topics" : [
-        "Image Models"
-      ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-16T18:30:00Z",
-      "id" : "2026-12-18-cc6882a66c11",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "You can talk to Muse on Meta’s AI smart glasses now",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1057612\/meta-ray-ban-ai-glasses-muse"
-        }
-      ],
-      "summary" : "Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.",
-      "summary_method" : "source-extract",
-      "title" : "You can talk to Muse on Meta’s AI smart glasses now",
-      "topics" : [
-        "AI"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
-    "source_count" : 9,
+    "source_count" : 7,
     "summary" : "• Introducing GPT-Live-1.2 with full-duplex video\n• Gemini Titanium: frontier blue\/red team cybersecurity\n• Mistral takes aim at China’s open AI dominance with two new models",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-18",
-  "generated_at" : "2026-12-18T17:03:51Z",
+  "generated_at" : "2026-12-18T19:01:32Z",
   "processing_report" : {
-    "generated_at" : "2026-12-18T17:03:55Z",
+    "generated_at" : "2026-12-18T19:01:35Z",
     "high_card_count" : 2,
     "source_reports" : [
       {
-        "article_count" : 9,
+        "article_count" : 10,
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-18T15:23:25Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-18T17:03:55Z",
+        "processed_at" : "2026-12-18T19:01:35Z",
         "state" : "processed"
       },
       {
-        "article_count" : 8,
+        "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-18T17:03:55Z",
+        "processed_at" : "2026-12-18T19:01:35Z",
         "state" : "processed"
       },
       {
@@ -333,15 +333,15 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
         "article_count" : 19,
         "id" : "ars-technica-ai",
-        "latest_article_at" : "2026-12-17T21:45:45Z",
+        "latest_article_at" : "2026-12-18T17:00:22Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -349,7 +349,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -357,7 +357,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-16T20:03:38Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -365,15 +365,15 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-18T05:00:13Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "latent-space",
-        "latest_article_at" : "2026-12-18T15:00:00Z",
+        "latest_article_at" : "2026-12-18T17:59:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -381,7 +381,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-18T17:03:51Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -389,7 +389,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-17T12:00:06Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -397,7 +397,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -405,7 +405,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-18T08:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
@@ -413,7 +413,7 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-18T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-18T17:03:53Z",
+        "processed_at" : "2026-12-18T19:01:35Z",
         "state" : "processed"
       },
       {
@@ -421,7 +421,7 @@
         "id" : "tldr-ai",
         "latest_article_at" : "2026-12-18T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-18T17:03:51Z",
+        "processed_at" : "2026-12-18T19:01:32Z",
         "state" : "processed"
       },
       {
@@ -429,15 +429,15 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-18T16:00:00Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-18T17:03:51Z",
+        "processed_at" : "2026-12-18T19:01:32Z",
         "state" : "processed"
       },
       {
-        "article_count" : 11,
+        "article_count" : 12,
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-17T06:04:30Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-18T17:03:55Z",
+        "processed_at" : "2026-12-18T19:01:35Z",
         "state" : "processed"
       },
       {
@@ -445,14 +445,14 @@
         "id" : "algorithmic-bridge",
         "latest_article_at" : "2026-12-18T14:45:58Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "processed"
       },
       {
-        "article_count" : 5,
+        "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-18T17:03:55Z",
+        "processed_at" : "2026-12-18T19:01:35Z",
         "state" : "processed"
       },
       {
@@ -460,7 +460,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-18T13:00:03Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-18T17:03:51Z",
+        "processed_at" : "2026-12-18T19:01:32Z",
         "state" : "processed"
       },
       {
@@ -468,7 +468,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-18T17:03:52Z",
+        "processed_at" : "2026-12-18T19:01:33Z",
         "state" : "empty"
       }
     ],
