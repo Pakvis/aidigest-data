@@ -35,6 +35,39 @@
     },
     {
       "confidence" : "high",
+      "consolidation" : {
+        "latest_source_at" : "2026-12-18T00:00:00Z",
+        "message_count" : 2,
+        "reason" : "Multiple sources reported the same story.",
+        "source_count" : 2
+      },
+      "created_at" : "2026-12-18T00:00:00Z",
+      "id" : "2026-12-18-66e6b2352fee",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "TLDR AI",
+          "title" : "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
+          "url" : "https:\/\/tldr.tech\/ai\/2026-12-18"
+        },
+        {
+          "source_name" : "TechCrunch AI",
+          "title" : "Mistral takes aim at China’s open AI dominance with two new models",
+          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models\/"
+        }
+      ],
+      "summary" : "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "summary_method" : "source-extract",
+      "title" : "Mistral takes aim at China’s open AI dominance with two new models",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
+      "confidence" : "high",
       "created_at" : "2026-12-17T17:00:00Z",
       "id" : "2026-12-18-080ced9b6070",
       "importance" : "medium",
@@ -167,28 +200,6 @@
     },
     {
       "confidence" : "medium",
-      "created_at" : "2026-12-17T18:29:37Z",
-      "id" : "2026-12-18-66e6b2352fee",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "TechCrunch AI",
-          "title" : "Mistral takes aim at China’s open AI dominance with two new models",
-          "url" : "https:\/\/techcrunch.com\/2026\/12\/17\/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models\/"
-        }
-      ],
-      "summary" : "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "summary_method" : "source-extract",
-      "title" : "Mistral takes aim at China’s open AI dominance with two new models",
-      "topics" : [
-        "AI"
-      ]
-    },
-    {
-      "confidence" : "medium",
       "created_at" : "2026-12-17T17:00:00Z",
       "id" : "2026-12-18-ced1df6c505e",
       "importance" : "medium",
@@ -232,6 +243,28 @@
       ]
     },
     {
+      "confidence" : "low",
+      "created_at" : "2026-12-18T14:45:58Z",
+      "id" : "2026-12-18-96139f92afc4",
+      "importance" : "medium",
+      "key_insights" : [
+
+      ],
+      "sources" : [
+        {
+          "source_name" : "The Algorithmic Bridge",
+          "title" : "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+          "url" : "https:\/\/www.thealgorithmicbridge.com\/p\/why-i-dont-trust-ai-predictions-even"
+        }
+      ],
+      "summary" : "People are making important, even life-changing, decisions based on the fact that the AI industry has a great prediction track record. If they’ve said X and Y would happen and X and Y happened, then when they say Z will happen—even if Z is the extinction of humanity or some other nuisance—I’ll take them seriously.",
+      "summary_method" : "source-extract",
+      "title" : "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+      "topics" : [
+        "AI"
+      ]
+    },
+    {
       "confidence" : "high",
       "consolidation" : {
         "latest_source_at" : "2026-12-16T22:01:11Z",
@@ -263,41 +296,19 @@
       "topics" : [
         "Gemini"
       ]
-    },
-    {
-      "confidence" : "medium",
-      "created_at" : "2026-12-16T18:30:00Z",
-      "id" : "2026-12-18-cc6882a66c11",
-      "importance" : "medium",
-      "key_insights" : [
-
-      ],
-      "sources" : [
-        {
-          "source_name" : "The Verge AI",
-          "title" : "You can talk to Muse on Meta’s AI smart glasses now",
-          "url" : "https:\/\/www.theverge.com\/ai-artificial-intelligence\/1057612\/meta-ray-ban-ai-glasses-muse"
-        }
-      ],
-      "summary" : "Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for the next step on a travel itinerary you gave Muse, or telling the AI to add an event you spot on a flyer to your calendar. You can continue your conversations and tasks with Muse across different devices, like asking Muse to edit a document from your glasses and checking its changes on your phone.",
-      "summary_method" : "source-extract",
-      "title" : "You can talk to Muse on Meta’s AI smart glasses now",
-      "topics" : [
-        "AI"
-      ]
     }
   ],
   "count" : 12,
   "daily_summary" : {
     "headline" : "At a glance",
     "source_count" : 7,
-    "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Introducing EmbeddingGemma for Biomedicine\n• OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "summary" : "• Gemini Titanium: frontier blue\/red team cybersecurity\n• Mistral takes aim at China’s open AI dominance with two new models\n• Introducing EmbeddingGemma for Biomedicine",
     "watch" : "Read the original articles for full context."
   },
   "date" : "2026-12-18",
-  "generated_at" : "2026-12-18T13:04:09Z",
+  "generated_at" : "2026-12-18T15:01:31Z",
   "processing_report" : {
-    "generated_at" : "2026-12-18T13:04:12Z",
+    "generated_at" : "2026-12-18T15:01:35Z",
     "high_card_count" : 1,
     "source_reports" : [
       {
@@ -305,14 +316,14 @@
         "id" : "ai-breakfast",
         "latest_article_at" : "2026-12-16T16:45:08Z",
         "name" : "AI Breakfast",
-        "processed_at" : "2026-12-18T13:04:12Z",
+        "processed_at" : "2026-12-18T15:01:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 12,
         "id" : "ai-daily-brief",
         "name" : "AI Daily Brief",
-        "processed_at" : "2026-12-18T13:04:12Z",
+        "processed_at" : "2026-12-18T15:01:34Z",
         "state" : "processed"
       },
       {
@@ -320,7 +331,7 @@
         "id" : "ai-news",
         "latest_article_at" : "2026-09-09T05:44:39Z",
         "name" : "AI News (Swyx)",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -328,7 +339,7 @@
         "id" : "ars-technica-ai",
         "latest_article_at" : "2026-12-17T21:45:45Z",
         "name" : "Ars Technica AI",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -336,7 +347,7 @@
         "id" : "google-ai-blog",
         "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "Google AI Blog",
-        "processed_at" : "2026-12-18T13:04:09Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -344,7 +355,7 @@
         "id" : "deepmind-blog",
         "latest_article_at" : "2026-12-16T20:03:38Z",
         "name" : "Google DeepMind",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -352,15 +363,15 @@
         "id" : "huggingface-blog",
         "latest_article_at" : "2026-12-18T05:00:13Z",
         "name" : "Hugging Face Blog",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "latent-space",
-        "latest_article_at" : "2026-12-18T03:39:31Z",
+        "latest_article_at" : "2026-12-18T15:00:00Z",
         "name" : "Latent Space",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -368,7 +379,7 @@
         "id" : "microsoft-ai-blog",
         "latest_article_at" : "2026-12-08T12:00:02Z",
         "name" : "Microsoft AI Blog",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -376,7 +387,7 @@
         "id" : "mistral-news",
         "latest_article_at" : "2026-12-17T12:00:06Z",
         "name" : "Mistral AI",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -384,7 +395,7 @@
         "id" : "one-useful-thing",
         "latest_article_at" : "2026-11-30T22:03:20Z",
         "name" : "One Useful Thing",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -392,7 +403,7 @@
         "id" : "openai-news",
         "latest_article_at" : "2026-12-17T17:00:00Z",
         "name" : "OpenAI News",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "processed"
       },
       {
@@ -400,15 +411,15 @@
         "id" : "superhuman-ai",
         "latest_article_at" : "2026-12-18T12:02:57Z",
         "name" : "Superhuman AI",
-        "processed_at" : "2026-12-18T13:04:12Z",
+        "processed_at" : "2026-12-18T15:01:34Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "tldr-ai",
-        "latest_article_at" : "2026-12-17T00:00:00Z",
+        "latest_article_at" : "2026-12-18T00:00:00Z",
         "name" : "TLDR AI",
-        "processed_at" : "2026-12-18T13:04:09Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -416,7 +427,7 @@
         "id" : "techcrunch-ai",
         "latest_article_at" : "2026-12-18T01:32:25Z",
         "name" : "TechCrunch AI",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -424,22 +435,22 @@
         "id" : "the-ai-report",
         "latest_article_at" : "2026-12-17T06:04:30Z",
         "name" : "The AI Report",
-        "processed_at" : "2026-12-18T13:04:12Z",
+        "processed_at" : "2026-12-18T15:01:35Z",
         "state" : "processed"
       },
       {
         "article_count" : 20,
         "id" : "algorithmic-bridge",
-        "latest_article_at" : "2026-12-15T17:47:02Z",
+        "latest_article_at" : "2026-12-18T14:45:58Z",
         "name" : "The Algorithmic Bridge",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
         "article_count" : 6,
         "id" : "the-neuron-daily",
         "name" : "The Neuron Daily",
-        "processed_at" : "2026-12-18T13:04:12Z",
+        "processed_at" : "2026-12-18T15:01:34Z",
         "state" : "processed"
       },
       {
@@ -447,7 +458,7 @@
         "id" : "the-verge-ai",
         "latest_article_at" : "2026-12-18T13:00:03Z",
         "name" : "The Verge AI",
-        "processed_at" : "2026-12-18T13:04:09Z",
+        "processed_at" : "2026-12-18T15:01:32Z",
         "state" : "processed"
       },
       {
@@ -455,7 +466,7 @@
         "id" : "aireport-nl",
         "message" : "Source returned no usable AI articles.",
         "name" : "AI Report (NL)",
-        "processed_at" : "2026-12-18T13:04:10Z",
+        "processed_at" : "2026-12-18T15:01:33Z",
         "state" : "empty"
       }
     ],
